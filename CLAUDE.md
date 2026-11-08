@@ -128,3 +128,4 @@ Automated in-game tests are run by `angelsdev-unit-test`:
 
 - Removing or adding Angel's mods mid-save breaks things. Every rename needs a migration in the owning mod's `migrations/`.
 - Don't edit files inside the graphics mods unless the change is purely to assets.
+- `.gitignore` excludes `.vscode/`, `.idea/`, build artifacts (`*.zip`, `*.dat`, `mod-list.json`), `__pycache__/`, and `angelsdev-unit-test/log/`. `run_unit_tests_PWJ.bat` is also ignored — it's a personal, machine-specific copy of `run_unit_tests.bat`.
