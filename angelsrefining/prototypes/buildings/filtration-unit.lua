@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-filtration-unit"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -40,6 +42,9 @@ data:extend({
     order = "b[filtration-unit]-a[mk1]",
     place_result = "angels-filtration-unit",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -146,6 +151,9 @@ data:extend({
     order = "b[filtration-unit]-b[mk2]",
     place_result = "angels-filtration-unit-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -248,6 +256,9 @@ data:extend({
     order = "b[filtration-unit]-c[mk3]",
     place_result = "angels-filtration-unit-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

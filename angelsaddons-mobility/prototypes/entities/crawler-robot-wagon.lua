@@ -3,6 +3,7 @@ local cargo_selected_minimap_representation = data.raw["cargo-wagon"]["cargo-wag
 
 local funcs = require("prototypes.train-functions")
 local simulations = require("prototypes.factoriopedia-simulations")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   {
@@ -23,6 +24,9 @@ funcs.generate_train_items({
   order = "d[robot-wagon]",
   place_result = "angels-crawler-robot-wagon",
   stack_size = 5,
+  inventory_move_sound = item_sounds.metal_large_inventory_move,
+  pick_sound = item_sounds.locomotive_inventory_pickup,
+  drop_sound = item_sounds.metal_large_inventory_move,
 })
 
 funcs.generate_train_entities({

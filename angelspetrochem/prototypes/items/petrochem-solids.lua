@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   --PLASTICS
   {
@@ -44,6 +46,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-solids",
     order = "a[petrochem-solids]-b[resin]",
+    inventory_move_sound = item_sounds.plastic_inventory_move,
+    pick_sound = item_sounds.plastic_inventory_pickup,
+    drop_sound = item_sounds.plastic_inventory_move,
     stack_size = 200,
   },
   {
@@ -53,6 +58,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-solids",
     order = "a[petrochem-solids]-c[rubber]",
+    inventory_move_sound = item_sounds.plastic_inventory_move,
+    pick_sound = item_sounds.plastic_inventory_pickup,
+    drop_sound = item_sounds.plastic_inventory_move,
     stack_size = 200,
   },
   {
@@ -62,6 +70,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sulfur",
     order = "a[sulfer]-b[fluorite]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   --CHEMICAL POWDERS
@@ -72,6 +83,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sulfur",
     order = "c[solid-calcium-chloride]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -81,6 +95,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-carbon-oil-feed",
     order = "a[solid-oil-residual]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   --SODIUM
@@ -91,6 +108,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "a[sodium]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -100,6 +120,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "c[sodium-hydroxide]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -109,6 +132,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "b[sodium]-a[sodium-carbonate]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -118,6 +144,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "f[liquid-sodium-hydroxide]-a[sodium-hypochlorite]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -127,6 +156,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "b[sodium]-b[solid-sodium-cyanide]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -136,6 +168,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "b[sodium]-c[solid-sodium-nitrate]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -158,6 +193,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "c[catalyst-metal]-a[carrier]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   {
@@ -167,6 +205,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "c[catalyst-metal]-b[red]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   {
@@ -176,6 +217,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "c[catalyst-metal]-c[green]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   {
@@ -185,6 +229,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "c[catalyst-metal]-d[blue]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   {
@@ -194,6 +241,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "c[catalyst-metal]-e[yellow]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   {
@@ -203,6 +253,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "a[electrode]-a[new]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   {
@@ -212,6 +265,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "a[electrode]-b[used]",
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     stack_size = 200,
   },
   --COAL/CARBON
@@ -224,6 +280,9 @@ data:extend({
     order = "a[carbon]-b",
     fuel_categories = { "chemical" },
     fuel_value = "2MJ",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -235,6 +294,9 @@ data:extend({
     order = "a[carbon]-c",
     fuel_categories = { "chemical" },
     fuel_value = "2.5MJ",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -246,6 +308,9 @@ data:extend({
     order = "b[coke]",
     fuel_categories = { "chemical" },
     fuel_value = "15MJ",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -257,6 +322,9 @@ data:extend({
     order = "a[carbon]-d",
     fuel_categories = { "chemical" },
     fuel_value = "3MJ",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   --SALTS --solid-salt and lithia-salt moved to refining's water treatment items
@@ -267,6 +335,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-nitrogen",
     order = "a",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -276,6 +347,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-nitrogen",
     order = "a",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   --ROCKET PARTS
@@ -286,6 +360,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-fuel",
     order = "b[rocket-fuel]-b",
+    inventory_move_sound = item_sounds.rocket_control_inventory_move,
+    pick_sound = item_sounds.rocket_control_inventory_pickup,
+    drop_sound = item_sounds.rocket_control_inventory_move,
     stack_size = 200,
   },
   {
@@ -295,6 +372,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-fuel",
     order = "b[rocket-fuel]-a",
+    inventory_move_sound = item_sounds.rocket_control_inventory_move,
+    pick_sound = item_sounds.rocket_control_inventory_pickup,
+    drop_sound = item_sounds.rocket_control_inventory_move,
     stack_size = 200,
   },
   {
@@ -308,6 +388,9 @@ data:extend({
     fuel_value = "10MJ",
     fuel_acceleration_multiplier = 1.8,
     fuel_top_speed_multiplier = 1.15,
+    inventory_move_sound = item_sounds.rocket_control_inventory_move,
+    pick_sound = item_sounds.rocket_control_inventory_pickup,
+    drop_sound = item_sounds.rocket_control_inventory_move,
     stack_size = 200,
   },
 })

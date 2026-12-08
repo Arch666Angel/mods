@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-cargo-hub"] =
   circuit_connector_definitions.create_single(universal_connector_template, {
     variation = 4,
@@ -32,6 +34,9 @@ data:extend({
     order = "a[roboport]-b",
     place_result = "angels-cargo-roboport",
     stack_size = 50,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "roboport",
@@ -152,6 +157,9 @@ data:extend({
     order = "a[roboport]-c",
     place_result = "angels-cargo-hub",
     stack_size = 50,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "roboport",
@@ -274,6 +282,9 @@ data:extend({
     order = "a[roboport]-a",
     place_result = "angels-cargo-box",
     stack_size = 50,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "roboport",

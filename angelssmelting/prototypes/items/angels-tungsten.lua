@@ -1,4 +1,5 @@
 local show_formula = settings.startup["angels-show-chemical-formula"].value
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   -- ORE
@@ -10,6 +11,9 @@ data:extend({
     subgroup = "angels-tungsten",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING INTERMEDIATE
   {
@@ -20,6 +24,9 @@ data:extend({
     subgroup = "angels-tungsten",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -29,6 +36,9 @@ data:extend({
     subgroup = "angels-tungsten",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -57,6 +67,9 @@ data:extend({
     subgroup = "angels-tungsten",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -84,6 +97,9 @@ data:extend({
     subgroup = "angels-tungsten",
     order = "e",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -94,6 +110,9 @@ data:extend({
     subgroup = "angels-tungsten",
     order = "h",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING INTERMEDIATE
   {
@@ -104,6 +123,9 @@ data:extend({
     subgroup = "angels-tungsten-casting",
     order = "i",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING RESULT
   {
@@ -114,6 +136,9 @@ data:extend({
     subgroup = "angels-tungsten-casting",
     order = "j",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- order k reserved for tungsten carbide plate (see tungsten override)
   -- order l reserved for copper tungsten plate (see tungsten override)

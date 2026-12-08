@@ -1,4 +1,5 @@
 local show_formula = settings.startup["angels-show-chemical-formula"].value
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   --SULFUR
@@ -87,6 +88,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sulfur",
     order = "b[solid-calcium-sulfate]",
+    inventory_move_sound = item_sounds.sulfur_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.sulfur_inventory_move,
     stack_size = 200,
   },
   {
@@ -96,6 +100,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "d[sodium-hydroxide]",
+    inventory_move_sound = item_sounds.sulfur_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.sulfur_inventory_move,
     stack_size = 200,
   },
   {
@@ -105,6 +112,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "b[filter-lime]-a[new]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -114,6 +124,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-catalysts",
     order = "b[filter-lime]-a[used]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
 })

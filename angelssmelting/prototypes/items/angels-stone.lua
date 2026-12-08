@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ORE
   -- SMELTING INTERMEDIATE
@@ -9,6 +11,9 @@ data:extend({
     subgroup = "angels-stone",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -19,6 +24,9 @@ data:extend({
     subgroup = "angels-stone",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -28,6 +36,9 @@ data:extend({
     subgroup = "angels-stone",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.brick_inventory_move,
+    pick_sound = item_sounds.brick_inventory_pickup,
+    drop_sound = item_sounds.brick_inventory_move,
   },
   {
     type = "item",
@@ -37,6 +48,9 @@ data:extend({
     subgroup = "angels-stone",
     order = "e",
     stack_size = angelsmods.trigger.pavement_stack_size,
+    inventory_move_sound = item_sounds.brick_inventory_move,
+    pick_sound = item_sounds.brick_inventory_pickup,
+    drop_sound = item_sounds.brick_inventory_move,
     place_as_tile = {
       result = "angels-tile-clay-brick",
       condition_size = 2,
@@ -69,6 +83,9 @@ data:extend({
     subgroup = "angels-stone-casting",
     order = "i",
     stack_size = angelsmods.trigger.pavement_stack_size,
+    inventory_move_sound = item_sounds.concrete_inventory_move,
+    pick_sound = item_sounds.concrete_inventory_pickup,
+    drop_sound = item_sounds.concrete_inventory_move,
     place_as_tile = {
       result = "angels-tile-concrete-brick",
       -- result = "tutorial-grid",
@@ -84,6 +101,9 @@ data:extend({
     subgroup = "angels-stone-casting",
     order = "j",
     stack_size = angelsmods.trigger.pavement_stack_size,
+    inventory_move_sound = item_sounds.concrete_inventory_move,
+    pick_sound = item_sounds.concrete_inventory_pickup,
+    drop_sound = item_sounds.concrete_inventory_move,
     place_as_tile = {
       result = "angels-tile-reinforced-concrete-brick",
       condition_size = 1,

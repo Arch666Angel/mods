@@ -18,6 +18,8 @@ local function angles_liquifier_fluid_boxes()
   }
 end
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-liquifier"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -60,6 +62,9 @@ data:extend({
     order = "f[liquifier]",
     place_result = "angels-liquifier",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -135,6 +140,9 @@ data:extend({
     order = "g[liquifier-2]",
     place_result = "angels-liquifier-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -210,6 +218,9 @@ data:extend({
     order = "h[liquifier-3]",
     place_result = "angels-liquifier-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -285,6 +296,9 @@ data:extend({
     order = "i[liquifier-4]",
     place_result = "angels-liquifier-4",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

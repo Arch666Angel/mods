@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-gas-refinery-small"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -40,6 +42,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-gas-refinery",
     order = "a[gas-refinery-small]-a",
     place_result = "angels-gas-refinery-small",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -382,6 +387,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-gas-refinery",
     order = "a[gas-refinery-small]-b",
     place_result = "angels-gas-refinery-small-2",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -724,6 +732,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-gas-refinery",
     order = "a[gas-refinery-small]-c",
     place_result = "angels-gas-refinery-small-3",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -1066,6 +1077,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-gas-refinery",
     order = "a[gas-refinery-small]-d",
     place_result = "angels-gas-refinery-small-4",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {

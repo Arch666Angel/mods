@@ -82,6 +82,8 @@ circuit_connector_definitions["angels-bio-refugium-biter"] =
     },
   })
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- FISH
   {
@@ -93,6 +95,9 @@ data:extend({
     order = "a",
     place_result = "angels-bio-refugium-fish",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -197,6 +202,9 @@ data:extend({
     order = "d",
     place_result = "angels-bio-refugium-puffer",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -314,6 +322,9 @@ data:extend({
     order = "e",
     place_result = "angels-bio-refugium-biter",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

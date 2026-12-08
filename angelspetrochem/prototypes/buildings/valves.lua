@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   --CHECK VALVE
   {
@@ -8,6 +10,9 @@ data:extend({
     subgroup = "angels-fluid-control",
     order = "a[valve]-a[valve-inspector]",
     place_result = "angels-valve-inspector",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -94,6 +99,9 @@ data:extend({
     subgroup = "angels-fluid-control",
     order = "a[valve]-b[valve-one-way]",
     place_result = "angels-valve-one-way",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -175,6 +183,9 @@ data:extend({
     subgroup = "angels-fluid-control",
     order = "a[valve]-c[valve-overflow]",
     place_result = "angels-valve-overflow",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -257,6 +268,9 @@ data:extend({
     subgroup = "angels-fluid-control",
     order = "a[valve]-d[valve-top-up]",
     place_result = "angels-valve-top-up",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {

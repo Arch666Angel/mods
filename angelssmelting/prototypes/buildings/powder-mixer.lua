@@ -26,6 +26,8 @@ circuit_connector_definitions["angels-ore-processing-machine"] =
     },
   })
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -41,6 +43,9 @@ data:extend({
     order = "a[powder-mixer]",
     place_result = "angels-powder-mixer",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -122,6 +127,9 @@ data:extend({
     order = "b[powder-mixer-2]",
     place_result = "angels-powder-mixer-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -203,6 +211,9 @@ data:extend({
     order = "c[powder-mixer-3]",
     place_result = "angels-powder-mixer-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -284,6 +295,9 @@ data:extend({
     order = "d[powder-mixer-4]",
     place_result = "angels-powder-mixer-4",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

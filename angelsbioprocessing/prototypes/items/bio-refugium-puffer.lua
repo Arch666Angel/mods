@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "fluid",
@@ -23,6 +25,9 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "ba",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -32,6 +37,9 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "bb",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -----------------------------------------------------------------------------
   -- PUFFERS ------------------------------------------------------------------
@@ -44,6 +52,9 @@ data:extend({
     subgroup = "angels-bio-puffer-1",
     order = "aa",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -53,6 +64,9 @@ data:extend({
     subgroup = "angels-bio-puffer-1",
     order = "ab",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -62,6 +76,9 @@ data:extend({
     subgroup = "angels-bio-puffer-1",
     order = "ac",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -71,6 +88,9 @@ data:extend({
     subgroup = "angels-bio-puffer-1",
     order = "ad",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -80,6 +100,9 @@ data:extend({
     subgroup = "angels-bio-puffer-1",
     order = "ae",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   -----------------------------------------------------------------------------
   -- EGGS ---------------------------------------------------------------------
@@ -92,6 +115,9 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "aa",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -101,6 +127,9 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "ab",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -110,6 +139,9 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "ac",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -119,6 +151,9 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "ad",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -128,5 +163,8 @@ data:extend({
     subgroup = "angels-bio-puffer-egg",
     order = "ae",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
 })

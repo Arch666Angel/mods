@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-ore-crusher"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -41,6 +43,9 @@ data:extend({
     order = "a[burner-ore-crusher]",
     place_result = "angels-burner-ore-crusher",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -129,6 +134,9 @@ data:extend({
     order = "b[ore-crusher]",
     place_result = "angels-ore-crusher",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -207,6 +215,9 @@ data:extend({
     order = "c[ore-crusher-2]",
     place_result = "angels-ore-crusher-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -285,6 +296,9 @@ data:extend({
     order = "d[ore-crusher-3]",
     place_result = "angels-ore-crusher-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

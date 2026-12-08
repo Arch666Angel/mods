@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-construction-zone-expander"] =
   circuit_connector_definitions.create_single(universal_connector_template, {
     variation = 4,
@@ -30,6 +32,9 @@ data:extend({
     order = "b[expander]-c[construction]-a",
     place_result = "angels-construction-zone-expander",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",
@@ -125,6 +130,9 @@ data:extend({
     order = "b[expander]-c[construction]-b",
     place_result = "angels-construction-zone-expander-2",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",
@@ -220,6 +228,9 @@ data:extend({
     order = "b[expander]-c[construction]-c",
     place_result = "angels-construction-zone-expander-3",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",

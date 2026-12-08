@@ -3,6 +3,7 @@ local fluid_selected_minimap_representation = data.raw["fluid-wagon"]["fluid-wag
 
 local funcs = require("prototypes.train-functions")
 local simulations = require("prototypes.factoriopedia-simulations")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   {
@@ -23,6 +24,9 @@ funcs.generate_train_items({
   order = "z[angel-train]-c[petro]-b[gas-wagon]",
   place_result = "angels-petro-gas-wagon",
   stack_size = 5,
+  inventory_move_sound = item_sounds.fluid_inventory_move,
+  pick_sound = item_sounds.fluid_inventory_pickup,
+  drop_sound = item_sounds.fluid_inventory_move,
 })
 
 funcs.generate_train_entities({

@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-salination-plant"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -40,6 +42,9 @@ data:extend({
     order = "d[salination-plant]",
     place_result = "angels-salination-plant",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -140,6 +145,9 @@ data:extend({
     order = "e[salination-plant2-]",
     place_result = "angels-salination-plant-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

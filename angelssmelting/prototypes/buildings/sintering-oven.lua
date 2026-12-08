@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -13,6 +15,9 @@ data:extend({
     order = "a[sintering-oven]",
     place_result = "angels-sintering-oven",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -115,6 +120,9 @@ data:extend({
     order = "b[sintering-oven-2]",
     place_result = "angels-sintering-oven-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -217,6 +225,9 @@ data:extend({
     order = "c[sintering-oven-3]",
     place_result = "angels-sintering-oven-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -319,6 +330,9 @@ data:extend({
     order = "d[sintering-oven-4]",
     place_result = "angels-sintering-oven-4",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -421,6 +435,9 @@ data:extend({
     order = "d[sintering-oven-5]",
     place_result = "angels-sintering-oven-5",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

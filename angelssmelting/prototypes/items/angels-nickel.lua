@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ORE
   {
@@ -8,6 +10,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING INTERMEDIATE
   {
@@ -18,6 +23,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -27,6 +35,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -36,6 +47,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -45,6 +59,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "e",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -55,6 +72,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "f",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -64,6 +84,9 @@ data:extend({
     subgroup = "angels-nickel",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING INTERMEDIATE
   {
@@ -89,6 +112,9 @@ data:extend({
     subgroup = "angels-nickel-casting",
     order = "i",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING RESULT
   {
@@ -99,5 +125,8 @@ data:extend({
     subgroup = "angels-nickel-casting",
     order = "j",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
 })

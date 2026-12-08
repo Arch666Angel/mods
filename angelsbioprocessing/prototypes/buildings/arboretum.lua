@@ -54,6 +54,8 @@ circuit_connector_definitions["angels-bio-generator"] =
     },
   })
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- GENERATOR
   {
@@ -69,6 +71,9 @@ data:extend({
     order = "b[generator]-a",
     place_result = "angels-bio-generator-temperate-1",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -193,6 +198,9 @@ data:extend({
     order = "b[generator]-b",
     place_result = "angels-bio-generator-swamp-1",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -317,6 +325,9 @@ data:extend({
     order = "b[generator]-c",
     place_result = "angels-bio-generator-desert-1",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -443,6 +454,9 @@ data:extend({
     order = "c[arboretum]-a", -- c[arboretum]-b reserved for bob greenhouse (see override)
     place_result = "angels-bio-arboretum-1",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

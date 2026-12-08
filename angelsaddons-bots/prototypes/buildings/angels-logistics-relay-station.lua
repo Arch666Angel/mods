@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-relay-station"] =
   circuit_connector_definitions.create_single(universal_connector_template, {
     variation = 4,
@@ -30,6 +32,9 @@ data:extend({
     order = "b[expander]-a[relay]-a",
     place_result = "angels-relay-station",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",
@@ -126,6 +131,9 @@ data:extend({
     order = "b[expander]-a[relay]-b",
     place_result = "angels-relay-station-2",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",
@@ -223,6 +231,9 @@ data:extend({
     order = "b[expander]-a[relay]-c",
     place_result = "angels-relay-station-3",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",

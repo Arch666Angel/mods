@@ -1,5 +1,7 @@
 local pollution_absorption_per_second = data.raw["tile"]["out-of-map"].absorptions_per_second.pollution
   * (2 ^ (settings.startup["angels-bio-tile-pollution-absorbtion-multiplier"].value - 1))
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -13,6 +15,9 @@ data:extend({
     subgroup = "angels-stone",
     order = "f",
     stack_size = angelsmods.trigger.pavement_stack_size,
+    inventory_move_sound = item_sounds.brick_inventory_move,
+    pick_sound = item_sounds.brick_inventory_pickup,
+    drop_sound = item_sounds.brick_inventory_move,
     place_as_tile = {
       result = "angels-bio-tile",
       condition_size = 4,

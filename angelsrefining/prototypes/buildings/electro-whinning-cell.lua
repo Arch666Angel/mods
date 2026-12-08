@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -12,6 +14,9 @@ data:extend({
     order = "d",
     place_result = "angels-electro-whinning-cell",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -108,6 +113,9 @@ data:extend({
     order = "e",
     place_result = "angels-electro-whinning-cell-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

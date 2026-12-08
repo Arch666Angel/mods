@@ -1,5 +1,6 @@
 require("util")
 local settings = require("prototypes/settings")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   --CAB
@@ -28,6 +29,9 @@ data:extend({
     order = mods["angelsindustries"] and "b[crawlers]-b" or "a",
     place_result = "angels-cab",
     stack_size = 1,
+    inventory_move_sound = item_sounds.vehicle_inventory_move,
+    pick_sound = item_sounds.vehicle_inventory_pickup,
+    drop_sound = item_sounds.vehicle_inventory_move,
   },
   {
     type = "gun",
@@ -54,6 +58,9 @@ data:extend({
       -- },
     },
     stack_size = 1,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "gun",
@@ -80,6 +87,9 @@ data:extend({
       -- },
     },
     stack_size = 1,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "car",
@@ -446,6 +456,9 @@ data:extend({
     subgroup = mods["angelsindustries"] and "angels-vehicle-car" or "angels-cab",
     order = mods["angelsindustries"] and "b[crawlers]-c" or "d[cannon-shell]-a[basic]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.ammo_small_inventory_move,
+    pick_sound = item_sounds.ammo_small_inventory_pickup,
+    drop_sound = item_sounds.ammo_small_inventory_move,
   },
   {
     type = "ammo",
@@ -479,6 +492,9 @@ data:extend({
     subgroup = mods["angelsindustries"] and "angels-vehicle-car" or "angels-cab",
     order = mods["angelsindustries"] and "b[crawlers]-d" or "d[cannon-shell]-a[basic]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.ammo_small_inventory_move,
+    pick_sound = item_sounds.ammo_small_inventory_pickup,
+    drop_sound = item_sounds.ammo_small_inventory_move,
   },
   {
     type = "projectile",

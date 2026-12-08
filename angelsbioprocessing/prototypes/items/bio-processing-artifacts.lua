@@ -1,6 +1,8 @@
 -------------------------------------------------------------------------------
 -- RED ARTIFACTS --------------------------------------------------------------
 -------------------------------------------------------------------------------
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   --PRE ARTIFACT
   {
@@ -11,6 +13,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "a[red]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })
 
@@ -27,6 +32,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "b[yellow]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })
 
@@ -43,6 +51,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "c[orange]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })
 
@@ -59,6 +70,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "d[blue]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })
 
@@ -75,6 +89,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "e[purple]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })
 
@@ -91,6 +108,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "f[green]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })
 
@@ -107,5 +127,8 @@ data:extend({
     subgroup = "angels-bio-processing-alien-pre",
     order = "g[base]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })

@@ -31,6 +31,8 @@ local function floatationpipepictures()
   }
 end
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-ore-floatation-cell"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -73,6 +75,9 @@ data:extend({
     order = "a[ore-floatation-cell]",
     place_result = "angels-ore-floatation-cell",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -351,6 +356,9 @@ data:extend({
     order = "b[ore-floatation-cell-2]",
     place_result = "angels-ore-floatation-cell-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -629,6 +637,9 @@ data:extend({
     order = "c[ore-floatation-cell-3]",
     place_result = "angels-ore-floatation-cell-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

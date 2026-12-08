@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 local function angels_air_filter_fluid_boxes()
   return {
     {
@@ -58,6 +60,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-electrolyser",
     order = "b[angels-air-filter]-a",
     place_result = "angels-air-filter",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -122,6 +127,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-electrolyser",
     order = "b[angels-air-filter]-b",
     place_result = "angels-air-filter-2",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -186,6 +194,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-electrolyser",
     order = "b[angels-air-filter]-c",
     place_result = "angels-air-filter-3",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {

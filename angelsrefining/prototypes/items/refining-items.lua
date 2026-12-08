@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   ---------------------------------------------------------------------------
   -- TIER 1 -----------------------------------------------------------------
@@ -60,6 +62,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "a[angels-ore1-crushed]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -119,6 +124,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "b[angels-ore1-crushed]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -178,6 +186,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "c[angels-ore1-crushed]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -237,6 +248,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "d[angels-ore1-crushed]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -296,6 +310,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "e[angels-ore1-crushed]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -355,6 +372,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "f[angels-ore1-crushed]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- TIER 1.5 ---------------------------------------------------------------
@@ -367,6 +387,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -376,6 +399,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "h",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -385,6 +411,9 @@ data:extend({
     subgroup = "angels-ore-processing-a",
     order = "i",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -394,6 +423,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "j",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- TIER 2 -----------------------------------------------------------------
@@ -406,6 +438,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "a[angels-ore1-chunk]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -415,6 +450,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "b[angels-ore2-chunk]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -424,6 +462,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "c[angels-ore3-chunk]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -433,6 +474,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "d[angels-ore4-chunk]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -442,6 +486,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "e[angels-ore5-chunk]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -451,6 +498,9 @@ data:extend({
     subgroup = "angels-ore-processing-b",
     order = "f[angels-ore6-chunk]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- TIER 2.5 ---------------------------------------------------------------
@@ -477,6 +527,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -502,6 +555,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "h",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- TIER 3 -----------------------------------------------------------------
@@ -514,6 +570,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "a[angels-ore1-crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -523,6 +582,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "b[angels-ore2-crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -532,6 +594,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "c[angels-ore3-crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -541,6 +606,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "d[angels-ore4-crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -550,6 +618,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "e[angels-ore5-crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -559,6 +630,9 @@ data:extend({
     subgroup = "angels-ore-processing-c",
     order = "f[angels-ore6-crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- TIER 3.5 ---------------------------------------------------------------
@@ -612,6 +686,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -663,6 +740,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- TIER 4 -----------------------------------------------------------------
@@ -675,6 +755,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "a[angels-ore1-pure]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -684,6 +767,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "b[angels-ore2-pure]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -693,6 +779,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "c[angels-ore3-pure]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -702,6 +791,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "d[angels-ore4-pure]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -711,6 +803,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "e[angels-ore5-pure]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -720,6 +815,9 @@ data:extend({
     subgroup = "angels-ore-processing-d",
     order = "f[angels-ore6-pure]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- GEODES -----------------------------------------------------------------
@@ -732,6 +830,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -741,6 +842,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -750,6 +854,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -759,6 +866,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -768,6 +878,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "e",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -777,6 +890,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "f",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -786,6 +902,9 @@ data:extend({
     subgroup = "angels-geode-processing-1",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- EXTRAS -----------------------------------------------------------------
@@ -848,6 +967,9 @@ data:extend({
     subgroup = "angels-slag-processing-1",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -857,6 +979,9 @@ data:extend({
     subgroup = "angels-powderizer",
     order = "z[milling-drum]-a[new]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -866,6 +991,9 @@ data:extend({
     subgroup = "angels-powderizer",
     order = "z[milling-drum]-b[lubricated]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -875,6 +1003,9 @@ data:extend({
     subgroup = "angels-slag-processing-1",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -908,6 +1039,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "b[filter]-a[frame]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -917,6 +1051,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "b[filter]-b[coal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -926,6 +1063,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "b[filter]-c[ceramic]-a[new]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -935,6 +1075,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "b[filter]-c[ceramic]-b[used]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "fluid",
@@ -974,6 +1117,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "a[catalysator]-a[brown]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -983,6 +1129,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "a[catalysator]-b[green]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -992,6 +1141,9 @@ data:extend({
     subgroup = "angels-processing-crafting",
     order = "a[catalysator]-c[orange]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- VOID -------------------------------------------------------------------
@@ -1004,6 +1156,9 @@ data:extend({
     hidden = true,
     subgroup = "angels-processing-crafting",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   ---------------------------------------------------------------------------
   -- VANILLA ----------------------------------------------------------------
@@ -1016,6 +1171,9 @@ data:extend({
     subgroup = "angels-ore-processing-t0",
     order = "b[angels-iron-nugget]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -1025,6 +1183,9 @@ data:extend({
     subgroup = "angels-ore-processing-t0",
     order = "a[angels-iron-pebbles]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -1034,6 +1195,9 @@ data:extend({
     subgroup = "angels-ore-processing-t0",
     order = "c[angels-iron-slag]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -1043,6 +1207,9 @@ data:extend({
     subgroup = "angels-ore-processing-t0",
     order = "e[angels-copper-nugget]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -1052,6 +1219,9 @@ data:extend({
     subgroup = "angels-ore-processing-t0",
     order = "d[angels-copper-pebbles]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -1061,5 +1231,8 @@ data:extend({
     subgroup = "angels-ore-processing-t0",
     order = "f[angels-copper-slag]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })

@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-advanced-chemical-plant"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -39,6 +41,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-chemical-plant",
     order = "b[advanced]-a",
     place_result = "angels-advanced-chemical-plant",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -168,6 +173,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-chemical-plant",
     order = "b[advanced]-b",
     place_result = "angels-advanced-chemical-plant-2",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {

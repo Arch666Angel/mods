@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- STEEL SMELTING INTERMEDIATE
   -- STEEL SMELTING RESULTS
@@ -9,6 +11,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "f",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -18,6 +23,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "h",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- STEEL CASTING INTERMEDIATE
   {
@@ -43,6 +51,9 @@ data:extend({
     subgroup = "angels-steel-casting",
     order = "j",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -52,6 +63,9 @@ data:extend({
     subgroup = "angels-steel-casting",
     order = "k",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- STEEL CASTING RESULT
   {
@@ -62,6 +76,9 @@ data:extend({
     subgroup = "angels-steel-casting",
     order = "lb",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -71,6 +88,9 @@ data:extend({
     subgroup = "angels-steel-casting",
     order = "m",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- order n reserved for motor casting (see industries)
 })

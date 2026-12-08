@@ -1,4 +1,5 @@
 local sounds = require("__base__.prototypes.entity.sounds")
+local item_sounds = require("__base__.prototypes.item_sounds")
 local simulations = require("prototypes.factoriopedia-simulations")
 
 data:extend({
@@ -11,6 +12,9 @@ data:extend({
     order = "b[angels-logistics-robot]-a[cargo-robot]",
     place_result = "angels-cargo-robot",
     stack_size = 50,
+    inventory_move_sound = item_sounds.robotic_inventory_move,
+    pick_sound = item_sounds.robotic_inventory_pickup,
+    drop_sound = item_sounds.robotic_inventory_move,
   },
   {
     type = "logistic-robot",
@@ -133,6 +137,9 @@ data:extend({
     order = "b[angels-logistics-robot]-b[cargo-robot-2]",
     place_result = "angels-cargo-robot-2",
     stack_size = 50,
+    inventory_move_sound = item_sounds.robotic_inventory_move,
+    pick_sound = item_sounds.robotic_inventory_pickup,
+    drop_sound = item_sounds.robotic_inventory_move,
   },
   {
     type = "logistic-robot",

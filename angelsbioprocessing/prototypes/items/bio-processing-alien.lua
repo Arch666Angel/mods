@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ALIEN
   {
@@ -21,6 +23,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "a[alien]-b[bacteria]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -47,6 +52,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "b[dish]-a[petri]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.science_inventory_move,
+    pick_sound = item_sounds.science_inventory_pickup,
+    drop_sound = item_sounds.science_inventory_move,
   },
   {
     type = "item",
@@ -56,6 +64,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "b[dish]-b[substrate]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.science_inventory_move,
+    pick_sound = item_sounds.science_inventory_pickup,
+    drop_sound = item_sounds.science_inventory_move,
   },
   {
     type = "item",
@@ -65,6 +76,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "b[dish]-c[seeded]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.science_inventory_move,
+    pick_sound = item_sounds.science_inventory_pickup,
+    drop_sound = item_sounds.science_inventory_move,
   },
   {
     type = "item",
@@ -74,6 +88,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "b[dish]-d[seed]-a[crystal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -83,6 +100,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "b[dish]-d[seed]-b[egg-shell]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 
   -- DISH USAGE
@@ -94,6 +114,9 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "c[crystal]-a[enhancer]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -103,5 +126,8 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "c[crystal]-b[grindstone]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
 })

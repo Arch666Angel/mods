@@ -1,4 +1,5 @@
 local show_formula = settings.startup["angels-show-chemical-formula"].value
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   --CHLORINE
@@ -129,6 +130,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "f[liquid-sodium-hydroxide]-b[solid-sodium-chlorate]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {
@@ -138,6 +142,9 @@ data:extend({
     icon_size = 32,
     subgroup = "angels-petrochem-sodium",
     order = "f[liquid-sodium-hydroxide]-c[solid-sodium-perchlorate]",
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
     stack_size = 200,
   },
   {

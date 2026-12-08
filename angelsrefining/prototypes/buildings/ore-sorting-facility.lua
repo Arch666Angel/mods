@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-ore-sorting-facility"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -40,6 +42,9 @@ data:extend({
     order = "a[ore-sorting-facility]",
     place_result = "angels-ore-sorting-facility",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -119,6 +124,9 @@ data:extend({
     order = "b[ore-sorting-facility-2]",
     place_result = "angels-ore-sorting-facility-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -198,6 +206,9 @@ data:extend({
     order = "c[ore-sorting-facility-3]",
     place_result = "angels-ore-sorting-facility-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -277,6 +288,9 @@ data:extend({
     order = "d[ore-sorting-facility-4]",
     place_result = "angels-ore-sorting-facility-4",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -361,6 +375,9 @@ data:extend({
     order = "e[ore-sorting-facility-5]",
     place_result = "angels-ore-sorting-facility-5",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

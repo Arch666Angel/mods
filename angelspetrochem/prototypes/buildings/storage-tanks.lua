@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-storage-tank-1"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -94,6 +96,9 @@ data:extend({
     subgroup = "angels-fluid-tanks",
     order = "b[angels-storage-tank-1]",
     place_result = "angels-storage-tank-1",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -198,6 +203,9 @@ data:extend({
     subgroup = "angels-fluid-tanks",
     order = "c[angels-storage-tank-2]",
     place_result = "angels-storage-tank-2",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -301,6 +309,9 @@ data:extend({
     subgroup = "angels-fluid-tanks",
     order = "d",
     place_result = "angels-storage-tank-3",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {

@@ -1,4 +1,5 @@
 local show_formula = settings.startup["angels-show-chemical-formula"].value
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   -- ORE
@@ -10,6 +11,9 @@ data:extend({
     subgroup = "angels-platinum",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING INTERMEDIATE
   {
@@ -20,6 +24,9 @@ data:extend({
     subgroup = "angels-platinum",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -29,6 +36,9 @@ data:extend({
     subgroup = "angels-platinum",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",
@@ -57,6 +67,9 @@ data:extend({
     subgroup = "angels-platinum",
     order = "e",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -67,6 +80,9 @@ data:extend({
     subgroup = "angels-platinum",
     order = "f",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -76,6 +92,9 @@ data:extend({
     subgroup = "angels-platinum",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING INTERMEDIATE
   {
@@ -101,6 +120,9 @@ data:extend({
     subgroup = "angels-platinum-casting",
     order = "i",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -110,6 +132,9 @@ data:extend({
     subgroup = "angels-platinum-casting",
     order = "j",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wire_inventory_move,
+    pick_sound = item_sounds.wire_inventory_pickup,
+    drop_sound = item_sounds.wire_inventory_move,
   },
   -- CASTING RESULT
   {
@@ -120,6 +145,9 @@ data:extend({
     subgroup = "angels-platinum-casting",
     order = "k",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -129,5 +157,8 @@ data:extend({
     subgroup = "angels-platinum-casting",
     order = "l",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wire_inventory_move,
+    pick_sound = item_sounds.wire_inventory_pickup,
+    drop_sound = item_sounds.wire_inventory_move,
   },
 })

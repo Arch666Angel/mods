@@ -26,6 +26,8 @@ circuit_connector_definitions["angels-bio-hatchery"] =
     },
   })
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -36,6 +38,9 @@ data:extend({
     order = "c",
     place_result = "angels-bio-hatchery",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "furnace",

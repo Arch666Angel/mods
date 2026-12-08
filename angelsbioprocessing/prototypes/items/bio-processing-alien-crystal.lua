@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -7,6 +9,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "d[powder]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 
   -- RAW
@@ -18,6 +23,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "a[raw]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -27,6 +35,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "a[raw]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -36,6 +47,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "a[raw]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 
   -- CUT
@@ -47,6 +61,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "b[split]-a[blue]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -56,6 +73,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "b[split]-b[red]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -65,6 +85,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "b[split]-c[green]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -74,6 +97,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "b[split]-a[blue]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -83,6 +109,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "b[split]-b[red]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -92,6 +121,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "b[split]-c[green]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -101,6 +133,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "b[split]-a[blue]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -110,6 +145,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "b[split]-b[red]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -119,6 +157,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "b[split]-c[green]-a[cut]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 
   -- CRYSTAL
@@ -130,6 +171,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "b[split]-a[blue]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -139,6 +183,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "b[split]-b[red]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -148,6 +195,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "b[split]-c[green]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -157,6 +207,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-splinter",
     order = "c[harmonic]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -166,6 +219,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "b[split]-a[blue]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -175,6 +231,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "b[split]-b[red]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -184,6 +243,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "b[split]-c[green]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -193,6 +255,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-shard",
     order = "c[harmonic]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -202,6 +267,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "b[split]-a[blue]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -211,6 +279,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "b[split]-b[red]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -220,6 +291,9 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "b[split]-c[green]-b[polished]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -229,5 +303,8 @@ data:extend({
     subgroup = "angels-bio-biter-processing-crystal-full",
     order = "c[harmonic]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })

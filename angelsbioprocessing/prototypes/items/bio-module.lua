@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "module-category",
@@ -14,6 +16,9 @@ data:extend({
     tier = 1,
     order = "d[yield]-a[angels-bio-yield-module-1]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     effect = {
       productivity = 0.15,
       pollution = 0.15, -- extra pollution absorption
@@ -30,6 +35,9 @@ data:extend({
     tier = 2,
     order = "d[yield]-a[angels-bio-yield-module-2]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     effect = {
       productivity = 0.3,
       pollution = 0.3, -- extra pollution absorption
@@ -46,6 +54,9 @@ data:extend({
     tier = 3,
     order = "d[yield]-a[angels-bio-yield-module-3]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.module_inventory_move,
+    pick_sound = item_sounds.module_inventory_pickup,
+    drop_sound = item_sounds.module_inventory_move,
     effect = {
       productivity = 0.5,
       pollution = 0.5, -- extra pollution absorption
@@ -66,6 +77,9 @@ if mods["bobmodules"] then
       tier = 4,
       order = "b-y-4",
       stack_size = 50,
+      inventory_move_sound = item_sounds.module_inventory_move,
+      pick_sound = item_sounds.module_inventory_pickup,
+      drop_sound = item_sounds.module_inventory_move,
       effect = {
         productivity = 0.4,
         pollution = 2, -- extra pollution absorption
@@ -82,6 +96,9 @@ if mods["bobmodules"] then
       tier = 5,
       order = "b-y-5",
       stack_size = 50,
+      inventory_move_sound = item_sounds.module_inventory_move,
+      pick_sound = item_sounds.module_inventory_pickup,
+      drop_sound = item_sounds.module_inventory_move,
       effect = {
         productivity = 0.5,
         pollution = 2.5, -- extra pollution absorption

@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- SOLDER SMELTING INTERMEDIATE
   -- SOLDER SMELTING RESULTS
@@ -25,6 +27,9 @@ data:extend({
     subgroup = "angels-solder-casting",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- SOLDER CASTING RESULT
   {
@@ -35,5 +40,8 @@ data:extend({
     subgroup = "angels-solder-casting",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
 })

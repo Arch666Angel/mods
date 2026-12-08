@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -7,6 +9,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-steam",
     order = "b[angels-flare-stack]",
     place_result = "angels-flare-stack",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {

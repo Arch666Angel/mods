@@ -27,6 +27,8 @@ local function angels_washing_plant_fluid_boxes()
   }
 end
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-washing-plant"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -69,6 +71,9 @@ data:extend({
     order = "b",
     place_result = "angels-washing-plant",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -144,6 +149,9 @@ data:extend({
     order = "c",
     place_result = "angels-washing-plant-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

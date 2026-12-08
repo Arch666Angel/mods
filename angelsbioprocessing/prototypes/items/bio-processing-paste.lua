@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   --PASTE
   {
@@ -8,6 +10,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-cobalt]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -17,6 +22,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-copper]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -26,6 +34,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-gold]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -35,6 +46,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-iron]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -44,6 +58,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-silver]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -53,6 +70,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-titanium]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -62,6 +82,9 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-tungsten]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -71,5 +94,8 @@ data:extend({
     subgroup = "angels-bio-processing-paste",
     order = "a[paste-zinc]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })

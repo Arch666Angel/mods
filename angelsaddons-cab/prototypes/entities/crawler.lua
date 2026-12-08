@@ -1,4 +1,5 @@
 require("util")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   --CRAWLER
@@ -25,6 +26,9 @@ data:extend({
     order = "b[crawlers]-a",
     place_result = "angels-crawler",
     stack_size = 1,
+    inventory_move_sound = item_sounds.vehicle_inventory_move,
+    pick_sound = item_sounds.vehicle_inventory_pickup,
+    drop_sound = item_sounds.vehicle_inventory_move,
   },
   {
     type = "car",

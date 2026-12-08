@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 if angelsmods.addons.storage.pressuretank then
   circuit_connector_definitions["angels-pressure-tank-1"] =
     circuit_connector_definitions.create_vector(universal_connector_template, {
@@ -38,6 +40,9 @@ if angelsmods.addons.storage.pressuretank then
       order = "e",
       place_result = "angels-pressure-tank-1",
       stack_size = 10,
+      inventory_move_sound = item_sounds.metal_large_inventory_move,
+      pick_sound = item_sounds.metal_large_inventory_pickup,
+      drop_sound = item_sounds.metal_large_inventory_move,
     },
     {
       type = "storage-tank",
@@ -152,6 +157,9 @@ if angelsmods.addons.storage.inlinetank and not mods["angelspetrochem"] then
       order = "b[fluid]-b[inline-storage-tank]",
       place_result = "angels-storage-tank-3",
       stack_size = 10,
+      inventory_move_sound = item_sounds.metal_large_inventory_move,
+      pick_sound = item_sounds.metal_large_inventory_pickup,
+      drop_sound = item_sounds.metal_large_inventory_move,
     },
     {
       type = "storage-tank",

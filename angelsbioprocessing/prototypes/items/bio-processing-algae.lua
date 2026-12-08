@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   --BROWN
   {
@@ -8,6 +10,9 @@ data:extend({
     subgroup = "angels-bio-processing-brown",
     order = "a[algae-brown]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -17,6 +22,9 @@ data:extend({
     subgroup = "angels-bio-processing-brown",
     order = "b[solid-alginic-acid]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   --GREEN
   {
@@ -27,6 +35,9 @@ data:extend({
     subgroup = "angels-bio-processing-green",
     order = "a[algae-green]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -36,6 +47,9 @@ data:extend({
     subgroup = "angels-bio-processing-green",
     order = "c[paste-cellulose]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   --BLUE
   {
@@ -46,6 +60,9 @@ data:extend({
     subgroup = "angels-bio-processing-blue",
     order = "a[algae-blue]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -55,6 +72,9 @@ data:extend({
     subgroup = "angels-bio-processing-blue",
     order = "b[blue-cellulose-fiber]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   --RED
   {
@@ -65,6 +85,9 @@ data:extend({
     subgroup = "angels-bio-processing-red",
     order = "a[algae-red]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -74,6 +97,9 @@ data:extend({
     subgroup = "angels-bio-processing-red",
     order = "b[red-cellulose-fiber]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -83,5 +109,8 @@ data:extend({
     subgroup = "angels-bio-processing-red",
     order = "c[solid-calcium-carbonate]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })

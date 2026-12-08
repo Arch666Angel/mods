@@ -43,6 +43,8 @@ local function angels_crystallizer_fluid_boxes()
   }
 end
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-crystallizer"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -85,6 +87,9 @@ data:extend({
     order = "c[crystallizer]-a[mk1]",
     place_result = "angels-crystallizer",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -162,6 +167,9 @@ data:extend({
     order = "c[crystallizer]-b[mk2]",
     place_result = "angels-crystallizer-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -239,6 +247,9 @@ data:extend({
     order = "c[crystallizer]-c[mk3]",
     place_result = "angels-crystallizer-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

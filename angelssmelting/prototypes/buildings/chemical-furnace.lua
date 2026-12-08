@@ -59,6 +59,8 @@ circuit_connector_definitions["angels-chemical-furnace"] =
     },
   })
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -74,6 +76,9 @@ data:extend({
     order = "a[angels-chemical-furnace]",
     place_result = "angels-chemical-furnace",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -207,6 +212,9 @@ data:extend({
     order = "b[angels-chemical-furnace-2]",
     place_result = "angels-chemical-furnace-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -340,6 +348,9 @@ data:extend({
     order = "c[angels-chemical-furnace-3]",
     place_result = "angels-chemical-furnace-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -473,6 +484,9 @@ data:extend({
     order = "d[angels-chemical-furnace-4]",
     place_result = "angels-chemical-furnace-4",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

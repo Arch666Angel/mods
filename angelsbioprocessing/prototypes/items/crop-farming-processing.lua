@@ -1,6 +1,8 @@
 local show_formula = settings.startup["angels-show-chemical-formula"].value
 local AF = angelsmods.functions
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -----------------------------------------------------------------------------
   -- VEGETABLES ---------------------------------------------------------------
@@ -13,6 +15,9 @@ data:extend({
     subgroup = "angels-bio-processor-nutrient",
     order = "a[vegetables]-a",
     stack_size = 500,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -22,6 +27,9 @@ data:extend({
     subgroup = "angels-bio-processor-nutrient",
     order = "a[vegetables]-b",
     stack_size = 500,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -31,6 +39,9 @@ data:extend({
     subgroup = "angels-bio-processor-nutrient",
     order = "a[vegetables]-c",
     stack_size = 500,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -40,6 +51,9 @@ data:extend({
     subgroup = "angels-bio-processor-nutrient",
     order = "a[vegetables]-d",
     stack_size = 500,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -49,6 +63,9 @@ data:extend({
     subgroup = "angels-bio-processor-nutrient",
     order = "a[vegetables]-e",
     stack_size = 500,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -58,6 +75,9 @@ data:extend({
     subgroup = "angels-bio-processor-nutrient",
     order = "a[vegetables]-f",
     stack_size = 500,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -----------------------------------------------------------------------------
   -- PROCESSING ---------------------------------------------------------------

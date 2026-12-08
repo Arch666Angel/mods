@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -9,6 +11,9 @@ data:extend({
     fuel_categories = { "chemical" },
     fuel_value = "1MJ",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -20,6 +25,9 @@ data:extend({
     fuel_categories = { "chemical" },
     fuel_value = "8MJ",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -31,6 +39,9 @@ data:extend({
     fuel_categories = { "chemical" },
     fuel_value = "6MJ",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -42,6 +53,9 @@ data:extend({
     fuel_categories = { "chemical" },
     fuel_value = "20MJ",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -51,6 +65,9 @@ data:extend({
     subgroup = "angels-bio-paper",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "fluid",
@@ -125,6 +142,9 @@ data:extend({
     subgroup = "angels-bio-paper",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -134,6 +154,9 @@ data:extend({
     subgroup = "angels-bio-arboretum-swamp",
     order = "b", -- order a reserved for seedling (see override)
     stack_size = 200,
+    inventory_move_sound = item_sounds.plastic_inventory_move,
+    pick_sound = item_sounds.plastic_inventory_pickup,
+    drop_sound = item_sounds.plastic_inventory_move,
   },
   {
     type = "item",
@@ -143,6 +166,9 @@ data:extend({
     subgroup = "angels-bio-arboretum-swamp",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.plastic_inventory_move,
+    pick_sound = item_sounds.plastic_inventory_pickup,
+    drop_sound = item_sounds.plastic_inventory_move,
   },
   {
     type = "item",
@@ -152,6 +178,9 @@ data:extend({
     subgroup = "angels-bio-arboretum-swamp",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.plastic_inventory_move,
+    pick_sound = item_sounds.plastic_inventory_pickup,
+    drop_sound = item_sounds.plastic_inventory_move,
   },
   {
     type = "item",
@@ -161,6 +190,9 @@ data:extend({
     subgroup = "angels-bio-arboretum",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -170,6 +202,9 @@ data:extend({
     subgroup = "angels-bio-arboretum",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -179,6 +214,9 @@ data:extend({
     subgroup = "angels-bio-arboretum",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -188,6 +226,9 @@ data:extend({
     subgroup = "angels-bio-arboretum",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "item",
@@ -197,6 +238,9 @@ data:extend({
     subgroup = "angels-bio-wood",
     order = "b[saw]-a[iron]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -206,6 +250,9 @@ data:extend({
     subgroup = "angels-bio-wood",
     order = "b[saw]-b[crystal-tipped]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -215,6 +262,9 @@ data:extend({
     subgroup = "angels-bio-wood",
     order = "b[saw]-c[crystal-full]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -224,5 +274,8 @@ data:extend({
     subgroup = "angels-bio-arboretum-temperate",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
 })

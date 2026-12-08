@@ -1,9 +1,14 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 local angel_ore_3 = {
   type = "item",
   name = "angels-ore3",
   subgroup = "angels-ores",
   order = "c[angels-ore3]",
   stack_size = 200,
+  inventory_move_sound = item_sounds.resource_inventory_move,
+  pick_sound = item_sounds.resource_inventory_pickup,
+  drop_sound = item_sounds.resource_inventory_move,
 }
 if settings.startup["angels-tryptophobia-friendly-stiratite"].value == true then
   angel_ore_3.icon = "__angelsrefininggraphics__/graphics/icons/angels-ore3/angels-ore3.png"
@@ -106,6 +111,9 @@ data:extend({
     subgroup = "angels-ores",
     order = "a[angels-ore1]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -115,6 +123,9 @@ data:extend({
     subgroup = "angels-ores",
     order = "b[angels-ore2]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   angel_ore_3,
   {
@@ -125,6 +136,9 @@ data:extend({
     subgroup = "angels-ores",
     order = "d[angels-ore4]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -176,6 +190,9 @@ data:extend({
     subgroup = "angels-ores",
     order = "e[angels-ore5]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -235,6 +252,9 @@ data:extend({
     subgroup = "angels-ores",
     order = "f[angels-ore6]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "fluid",

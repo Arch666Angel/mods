@@ -1,5 +1,6 @@
 local hit_effects = require("__base__.prototypes.entity.hit-effects")
 local sounds = require("__base__.prototypes.entity.sounds")
+local item_sounds = require("__base__.prototypes.item_sounds")
 local create_static_stripes = function(stripe, stripe_count)
   local stripes = {}
   for i = 1, stripe_count do
@@ -46,6 +47,9 @@ data:extend({
     order = "e",
     place_result = "angels-ground-water-pump",
     stack_size = 20,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "offshore-pump",

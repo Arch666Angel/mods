@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ORE
   -- SMELTING INTERMEDIATE
@@ -10,6 +12,9 @@ data:extend({
     subgroup = "angels-glass",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- CASTING INTERMEDIATE
   {
@@ -35,6 +40,9 @@ data:extend({
     subgroup = "angels-glass-casting",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wire_inventory_move,
+    pick_sound = item_sounds.wire_inventory_pickup,
+    drop_sound = item_sounds.wire_inventory_move,
   },
   -- CASTING RESULT
   {
@@ -45,6 +53,9 @@ data:extend({
     subgroup = "angels-glass-casting",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- order e is reserved for glass fiber board
 })

@@ -64,6 +64,8 @@ local function hydropipepictures2()
   }
 end
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-hydro-plant"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -106,6 +108,9 @@ data:extend({
     order = "a[hydro-plant]",
     place_result = "angels-hydro-plant",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -655,6 +660,9 @@ data:extend({
     order = "b[hydro-plant2-]",
     place_result = "angels-hydro-plant-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -1204,6 +1212,9 @@ data:extend({
     order = "b[hydro-plant2-]",
     place_result = "angels-hydro-plant-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
   },
   {
     type = "assembling-machine",

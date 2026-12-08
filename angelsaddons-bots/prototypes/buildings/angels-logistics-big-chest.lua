@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-big-chest"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {{
     variation = 5,
@@ -16,6 +18,9 @@ data:extend({
     order = "a",
     place_result = "angels-big-chest",
     stack_size = 50,
+    inventory_move_sound = item_sounds.metal_chest_inventory_move,
+    pick_sound = item_sounds.metal_chest_inventory_pickup,
+    drop_sound = item_sounds.metal_chest_inventory_move,
   },
   {
     type = "container",
@@ -63,6 +68,9 @@ data:extend({
     order = "f",
     place_result = "angels-logistic-chest-requester",
     stack_size = 50,
+    inventory_move_sound = item_sounds.metal_chest_inventory_move,
+    pick_sound = item_sounds.metal_chest_inventory_pickup,
+    drop_sound = item_sounds.metal_chest_inventory_move,
   },
   {
     type = "logistic-container",
@@ -111,6 +119,9 @@ data:extend({
     order = "c",
     place_result = "angels-logistic-chest-passive-provider",
     stack_size = 50,
+    inventory_move_sound = item_sounds.metal_chest_inventory_move,
+    pick_sound = item_sounds.metal_chest_inventory_pickup,
+    drop_sound = item_sounds.metal_chest_inventory_move,
   },
   {
     type = "logistic-container",
@@ -159,6 +170,9 @@ data:extend({
     order = "a",
     place_result = "angels-logistic-chest-active-provider",
     stack_size = 50,
+    inventory_move_sound = item_sounds.metal_chest_inventory_move,
+    pick_sound = item_sounds.metal_chest_inventory_pickup,
+    drop_sound = item_sounds.metal_chest_inventory_move,
   },
   {
     type = "logistic-container",
@@ -197,6 +211,9 @@ data:extend({
     order = "d",
     place_result = "angels-logistic-chest-storage",
     stack_size = 50,
+    inventory_move_sound = item_sounds.metal_chest_inventory_move,
+    pick_sound = item_sounds.metal_chest_inventory_pickup,
+    drop_sound = item_sounds.metal_chest_inventory_move,
   },
   {
     type = "logistic-container",
@@ -246,6 +263,9 @@ data:extend({
     order = "e",
     place_result = "angels-logistic-chest-buffer",
     stack_size = 50,
+    inventory_move_sound = item_sounds.metal_chest_inventory_move,
+    pick_sound = item_sounds.metal_chest_inventory_pickup,
+    drop_sound = item_sounds.metal_chest_inventory_move,
   },
   {
     type = "logistic-container",

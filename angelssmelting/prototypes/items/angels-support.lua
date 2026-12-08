@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   --COOLANT
   {
@@ -34,6 +36,9 @@ data:extend({
     subgroup = "angels-mold-casting",
     order = "a[positive-mold]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -43,6 +48,9 @@ data:extend({
     subgroup = "angels-mold-casting",
     order = "b[expendable]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -52,6 +60,9 @@ data:extend({
     subgroup = "angels-mold-casting",
     order = "c[non-expendable]-a[new]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "item",
@@ -63,5 +74,8 @@ data:extend({
     subgroup = "angels-mold-casting",
     order = "c[non-expendable]-b[used]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
 })

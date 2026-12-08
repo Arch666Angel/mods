@@ -3,6 +3,8 @@ Version: 2.1.4
 Date: ???
   Bugfixes:
     - Fixed stack overflow in add_recipe_category (1335)
+  Changes:
+    - Add missing item sounds (1223)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.3
 Date: 30.07.2026

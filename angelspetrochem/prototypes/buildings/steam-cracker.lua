@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-steam-cracker"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {
     {
@@ -39,6 +41,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-steam",
     order = "a[steam-cracker]-a",
     place_result = "angels-steam-cracker",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -184,6 +189,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-steam",
     order = "a[steam-cracker]-b",
     place_result = "angels-steam-cracker-2",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -314,6 +322,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-steam",
     order = "a[steam-cracker]-c",
     place_result = "angels-steam-cracker-3",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -444,6 +455,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-steam",
     order = "a[steam-cracker]-d",
     place_result = "angels-steam-cracker-4",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {

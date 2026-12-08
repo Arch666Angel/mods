@@ -3,6 +3,8 @@ Version: 2.1.2
 Date: ???
   Bugfixes:
     - Reduced clay brick mining time (1333)
+  Changes:
+    - Add missing item sounds (1223)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.1
 Date: 28.07.2026

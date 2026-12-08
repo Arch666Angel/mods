@@ -3,6 +3,7 @@ local selected_minimap_representation = data.raw["locomotive"]["locomotive"].sel
 
 local funcs = require("prototypes.train-functions")
 local simulations = require("prototypes.factoriopedia-simulations")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 local fixed_tint = { r = 119 / 255, g = 127 / 255, b = 113 / 255, a = 0.8 }
 
@@ -25,6 +26,9 @@ funcs.generate_train_items({
   order = "z[angel-train]-b[smelting]-b[locomotive-tender]",
   place_result = "angels-smelting-locomotive-tender",
   stack_size = 5,
+  inventory_move_sound = item_sounds.locomotive_inventory_move,
+  pick_sound = item_sounds.locomotive_inventory_pickup,
+  drop_sound = item_sounds.locomotive_inventory_move,
 })
 
 funcs.generate_train_entities({

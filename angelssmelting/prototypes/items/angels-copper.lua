@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ORE
   -- order a reserved for ore
@@ -10,6 +12,9 @@ data:extend({
     subgroup = "angels-copper",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -19,6 +24,9 @@ data:extend({
     subgroup = "angels-copper",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -28,6 +36,9 @@ data:extend({
     subgroup = "angels-copper",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -38,6 +49,9 @@ data:extend({
     subgroup = "angels-copper",
     order = "e",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -47,6 +61,9 @@ data:extend({
     subgroup = "angels-copper",
     order = "f",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING INTERMEDIATE
   {
@@ -72,6 +89,9 @@ data:extend({
     subgroup = "angels-copper-casting",
     order = "h",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -81,5 +101,8 @@ data:extend({
     subgroup = "angels-copper-casting",
     order = "i",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wire_inventory_move,
+    pick_sound = item_sounds.wire_inventory_pickup,
+    drop_sound = item_sounds.wire_inventory_move,
   },
 })

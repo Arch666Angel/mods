@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -----------------------------------------------------------------------------
   -- PROCESSING ---------------------------------------------------------------
@@ -10,6 +12,9 @@ data:extend({
     subgroup = "angels-bio-fish",
     order = "ca",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "item",
@@ -19,5 +24,8 @@ data:extend({
     subgroup = "angels-bio-processing-alien-intermediate",
     order = "a[alien]-d[processed-meat]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
 })

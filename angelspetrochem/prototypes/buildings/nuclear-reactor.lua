@@ -1,5 +1,6 @@
 local hit_effects = require("__base__.prototypes.entity.hit-effects")
 local sounds = require("__base__.prototypes.entity.sounds")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   {
@@ -10,6 +11,9 @@ data:extend({
     subgroup = "angels-power-nuclear",
     order = "a[reactor]-b",
     place_result = "angels-burner-reactor",
+    inventory_move_sound = item_sounds.reactor_inventory_move,
+    pick_sound = item_sounds.reactor_inventory_pickup,
+    drop_sound = item_sounds.reactor_inventory_move,
     stack_size = 10,
   },
   {

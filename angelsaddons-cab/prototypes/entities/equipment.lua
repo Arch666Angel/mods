@@ -1,5 +1,6 @@
 local setting = require("prototypes/settings").equipment
 local energyInterface = setting["energy-interface"]
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 local localisedPrefixes = {
   { "si-prefix-symbol-kilo" },
@@ -63,6 +64,9 @@ data:extend({
     subgroup = mods["angelsindustries"] and "angels-vehicle-car" or "angels-cab",
     order = mods["angelsindustries"] and "b[crawlers]-e" or "e[angels-cab-energy-interface]-a",
     stack_size = 50,
+    inventory_move_sound = item_sounds.electric_small_inventory_move,
+    pick_sound = item_sounds.electric_small_inventory_pickup,
+    drop_sound = item_sounds.electric_small_inventory_move,
   },
 })
 data:extend({
@@ -269,6 +273,9 @@ data:extend({
     subgroup = "angels-vehicle-equipment",
     order = "a[angels-burner-generator-vequip]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.reactor_inventory_move,
+    pick_sound = item_sounds.reactor_inventory_pickup,
+    drop_sound = item_sounds.reactor_inventory_move,
   },
   {
     type = "generator-equipment",
@@ -307,6 +314,9 @@ data:extend({
     subgroup = "angels-vehicle-equipment",
     order = "b[angels-fusion-reactor-vequip]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.reactor_inventory_move,
+    pick_sound = item_sounds.reactor_inventory_pickup,
+    drop_sound = item_sounds.reactor_inventory_move,
   },
   {
     type = "generator-equipment",
@@ -340,6 +350,9 @@ data:extend({
     subgroup = "angels-vehicle-equipment",
     order = "d[angels-repair-roboport-vequip]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport-equipment",
@@ -392,6 +405,9 @@ data:extend({
     subgroup = "angels-vehicle-equipment",
     order = "c[angels-construction-roboport-vequip]",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport-equipment",
@@ -446,6 +462,9 @@ data:extend({
     subgroup = "angels-vehicle-equipment",
     order = "e[angels-energy-heavy-shield-vequip]",
     stack_size = 20,
+    inventory_move_sound = item_sounds.energy_shield_inventory_move,
+    pick_sound = item_sounds.energy_shield_inventory_pickup,
+    drop_sound = item_sounds.energy_shield_inventory_move,
   },
   {
     type = "energy-shield-equipment",
@@ -483,6 +502,9 @@ data:extend({
     subgroup = "angels-vehicle-equipment",
     order = "f[rocket-defense-equipment]",
     stack_size = 20,
+    inventory_move_sound = item_sounds.turret_inventory_move,
+    pick_sound = item_sounds.turret_inventory_pickup,
+    drop_sound = item_sounds.turret_inventory_move,
   },
   {
     type = "active-defense-equipment",

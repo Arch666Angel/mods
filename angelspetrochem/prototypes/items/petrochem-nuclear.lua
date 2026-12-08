@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 -------------------------------------------------------------------------------
 -- ORE ------------------------------------------------------------------------
 -------------------------------------------------------------------------------
@@ -15,6 +17,9 @@ data:extend({
     },
     subgroup = "angels-ores",
     order = "i[thorium-ore]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 200,
   },
 })
@@ -31,6 +36,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "a[radioactive-element]-a[uranium-234]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 100,
   },
   --order a[radioactive-element]-b[uranium-235] reserved for uranium-235
@@ -43,6 +51,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "a[radioactive-element]-d[neptunium-240]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 100,
   },
   --Pu-239
@@ -53,6 +64,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "a[radioactive-element]-e[plutonium-239]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 100,
   },
   --Am-241
@@ -63,6 +77,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "a[radioactive-element]-f[americium-241]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 100,
   },
   --Cm-245
@@ -73,6 +90,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "a[radioactive-element]-g[curium-245]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 100,
   },
   --Th-232
@@ -83,6 +103,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "a[radioactive-element]-h[thorium-232]",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 100,
   },
 })
@@ -99,6 +122,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-processing",
     order = "b[nuclear-intermediate]-a",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 1,
   },
   -- NUCLEAR TRAIN FUEL
@@ -113,6 +139,9 @@ data:extend({
     fuel_top_speed_multiplier = 1.15,
     subgroup = "angels-petrochem-fuel",
     order = "k",
+    inventory_move_sound = item_sounds.fuel_cell_inventory_move,
+    pick_sound = item_sounds.fuel_cell_inventory_pickup,
+    drop_sound = item_sounds.fuel_cell_inventory_move,
     stack_size = 2,
   },
   {
@@ -126,6 +155,9 @@ data:extend({
     fuel_top_speed_multiplier = 1.15,
     subgroup = "angels-petrochem-fuel",
     order = "l",
+    inventory_move_sound = item_sounds.fuel_cell_inventory_move,
+    pick_sound = item_sounds.fuel_cell_inventory_pickup,
+    drop_sound = item_sounds.fuel_cell_inventory_move,
     stack_size = 2,
   },
 })
@@ -149,6 +181,9 @@ data:extend({
     burnt_result = "depleted-uranium-fuel-cell",
     fuel_value = "1.5GJ",
     fuel_glow_color = util.color("6aff00"), -- Green with hint of yellow
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
   --order "a[uranium]-b" reserved for uranium-fuel-cell
@@ -165,6 +200,9 @@ data:extend({
     burnt_result = "angels-depleted-mixed-oxide-cell",
     fuel_value = "8GJ",
     fuel_glow_color = util.color("ff9500"), -- Orange, slightly yellow
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
   {
@@ -174,6 +212,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-fuel-cell",
     order = "b[AMOX]-b",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
   --thorium-cell
@@ -188,6 +229,9 @@ data:extend({
     burnt_result = "angels-depleted-thorium-fuel-cell",
     fuel_value = "15GJ", --down from 50
     fuel_glow_color = util.color("ff190d"), -- Red, slightly towards orange
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
   {
@@ -197,6 +241,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-fuel-cell",
     order = "c[thorium]-b",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
   --deuterium-cell
@@ -211,6 +258,9 @@ data:extend({
     burnt_result = "angels-depleted-deuterium-fuel-cell",
     fuel_value = "80GJ",
     fuel_glow_color = util.color("00d5ff"), -- cyan per Lovely_Santa
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
   {
@@ -220,6 +270,9 @@ data:extend({
     icon_size = 64,
     subgroup = "angels-power-nuclear-fuel-cell",
     order = "d[deuterium]-b",
+    inventory_move_sound = item_sounds.nuclear_inventory_move,
+    pick_sound = item_sounds.nuclear_inventory_pickup,
+    drop_sound = item_sounds.nuclear_inventory_move,
     stack_size = 50,
   },
 })

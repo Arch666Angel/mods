@@ -1,4 +1,5 @@
 local hit_effects = require("__base__.prototypes.entity.hit-effects")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 data:extend({
   {
@@ -14,6 +15,9 @@ data:extend({
     order = "a[thermal-extractor]-a[bore]",
     place_result = "angels-thermal-bore",
     stack_size = 10,
+    inventory_move_sound = item_sounds.drill_inventory_move,
+    pick_sound = item_sounds.drill_inventory_pickup,
+    drop_sound = item_sounds.drill_inventory_move,
   },
   {
     type = "mining-drill",
@@ -111,6 +115,9 @@ data:extend({
     order = "a[thermal-extractor]-b[extractor]",
     place_result = "angels-thermal-extractor",
     stack_size = 10,
+    inventory_move_sound = item_sounds.drill_inventory_move,
+    pick_sound = item_sounds.drill_inventory_pickup,
+    drop_sound = item_sounds.drill_inventory_move,
   },
   {
     type = "mining-drill",

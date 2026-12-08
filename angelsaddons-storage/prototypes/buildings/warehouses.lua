@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-warehouse"] =
   circuit_connector_definitions.create_vector(universal_connector_template, {{
     variation = 4,
@@ -30,6 +32,9 @@ if angelsmods.addons.storage.warehouses then
       order = "a[angels-warehouse]",
       place_result = "angels-warehouse",
       stack_size = 10,
+      inventory_move_sound = item_sounds.metal_chest_inventory_move,
+      pick_sound = item_sounds.metal_chest_inventory_pickup,
+      drop_sound = item_sounds.metal_chest_inventory_move,
     },
     {
       type = "container",

@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ORE
   -- order a reserved for ore
@@ -10,6 +12,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -19,6 +24,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -28,6 +36,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -38,6 +49,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "e",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- order f reserved for ingot-steel (see alloys)
   {
@@ -48,6 +62,9 @@ data:extend({
     subgroup = "angels-iron",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- order h reserved for powder-steel (see alloys)
   -- CASTING INTERMEDIATE
@@ -74,6 +91,9 @@ data:extend({
     subgroup = "angels-iron-casting",
     order = "j",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -83,6 +103,9 @@ data:extend({
     subgroup = "angels-iron-casting",
     order = "k",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- order n reserved for motor casting (see industries)
 })

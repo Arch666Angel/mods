@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 local steam_per_second = 40 -- steam/s
 local power_per_steam = 30 -- kW
 local drain_power = 40 -- kW
@@ -46,6 +48,9 @@ data:extend({
     subgroup = "angels-boiler-building",
     order = "c[electric-boiler]-a",
     place_result = "angels-electric-boiler",
+    inventory_move_sound = item_sounds.steam_inventory_move,
+    pick_sound = item_sounds.steam_inventory_pickup,
+    drop_sound = item_sounds.steam_inventory_move,
     stack_size = 10,
   },
   {
@@ -192,6 +197,9 @@ data:extend({
     subgroup = "angels-boiler-building",
     order = "c[electric-boiler]-b",
     place_result = "angels-electric-boiler-2",
+    inventory_move_sound = item_sounds.steam_inventory_move,
+    pick_sound = item_sounds.steam_inventory_pickup,
+    drop_sound = item_sounds.steam_inventory_move,
     stack_size = 10,
   },
   {
@@ -341,6 +349,9 @@ data:extend({
     subgroup = "angels-boiler-building",
     order = "c[electric-boiler]-c",
     place_result = "angels-electric-boiler-3",
+    inventory_move_sound = item_sounds.steam_inventory_move,
+    pick_sound = item_sounds.steam_inventory_pickup,
+    drop_sound = item_sounds.steam_inventory_move,
     stack_size = 10,
   },
   {

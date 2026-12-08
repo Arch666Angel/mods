@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 local function angels_chemical_plant_fluid_boxes()
   return {
     {
@@ -191,6 +193,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-chemical-plant",
     order = "a[regular]-b[angel]-b",
     place_result = "angels-chemical-plant-2",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -318,6 +323,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-chemical-plant",
     order = "a[regular]-b[angel]-c",
     place_result = "angels-chemical-plant-3",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {
@@ -445,6 +453,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-chemical-plant",
     order = "a[regular]-b[angel]-d",
     place_result = "angels-chemical-plant-4",
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
     stack_size = 10,
   },
   {

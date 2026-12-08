@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -----------------------------------------------------------------------------
   -- BITERS -------------------------------------------------------------------
@@ -20,6 +22,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "a[small]-b[biter]-b[queen]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -29,6 +34,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "a[small]-b[biter]-a[normal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -48,6 +56,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "b[medium]-b[biter]-b[queen]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -57,6 +68,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "b[medium]-b[biter]-a[normal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -76,6 +90,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "c[big]-b[biter]-b[queen]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -85,6 +102,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "c[big]-b[biter]-a[normal]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -----------------------------------------------------------------------------
   -- EGGS ---------------------------------------------------------------------
@@ -97,6 +117,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "a[small]-a[egg]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -106,6 +129,9 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "b[medium]-a[egg]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -115,5 +141,8 @@ data:extend({
     subgroup = "angels-bio-biter",
     order = "c[big]-a[egg]",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
 })

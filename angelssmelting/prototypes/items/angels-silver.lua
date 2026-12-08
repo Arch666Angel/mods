@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   -- ORE
   {
@@ -8,6 +10,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "a",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- SMELTING INTERMEDIATE
   {
@@ -18,6 +23,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "b",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -27,6 +35,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "c",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -36,6 +47,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "d",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   -- e reserved for bob silver oxide (see silver override)
   {
@@ -46,6 +60,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "f",
     stack_size = 200,
+    inventory_move_sound = item_sounds.resource_inventory_move,
+    pick_sound = item_sounds.resource_inventory_pickup,
+    drop_sound = item_sounds.resource_inventory_move,
   },
   {
     type = "item",
@@ -55,6 +72,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "g",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- SMELTING RESULTS
   {
@@ -65,6 +85,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "h",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -74,6 +97,9 @@ data:extend({
     subgroup = "angels-silver",
     order = "i",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   -- CASTING INTERMEDIATE
   {
@@ -99,6 +125,9 @@ data:extend({
     subgroup = "angels-silver-casting",
     order = "k",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -108,6 +137,9 @@ data:extend({
     subgroup = "angels-silver-casting",
     order = "l",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wire_inventory_move,
+    pick_sound = item_sounds.wire_inventory_pickup,
+    drop_sound = item_sounds.wire_inventory_move,
   },
   -- CASTING RESULT
   {
@@ -118,6 +150,9 @@ data:extend({
     subgroup = "angels-silver-casting",
     order = "m",
     stack_size = 200,
+    inventory_move_sound = item_sounds.metal_small_inventory_move,
+    pick_sound = item_sounds.metal_small_inventory_pickup,
+    drop_sound = item_sounds.metal_small_inventory_move,
   },
   {
     type = "item",
@@ -127,5 +162,8 @@ data:extend({
     subgroup = "angels-silver-casting",
     order = "n",
     stack_size = 200,
+    inventory_move_sound = item_sounds.wire_inventory_move,
+    pick_sound = item_sounds.wire_inventory_pickup,
+    drop_sound = item_sounds.wire_inventory_move,
   },
 })

@@ -4,6 +4,8 @@ data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["ange
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["angels-swamp-tree"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["angels-desert-tree"] = {}
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -13,6 +15,9 @@ data:extend({
     subgroup = "angels-bio-arboretum-temperate",
     order = "b",
     stack_size = 10,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "tree",
@@ -71,6 +76,9 @@ data:extend({
     subgroup = "angels-bio-arboretum-temperate",
     order = "c",
     stack_size = 10,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "tree",
@@ -135,6 +143,9 @@ data:extend({
     subgroup = "angels-bio-arboretum-temperate",
     order = "d",
     stack_size = 10,
+    inventory_move_sound = item_sounds.wood_inventory_move,
+    pick_sound = item_sounds.wood_inventory_pickup,
+    drop_sound = item_sounds.wood_inventory_move,
   },
   {
     type = "tree",

@@ -1,5 +1,6 @@
 local hit_effects = require("__base__/prototypes/entity/hit-effects")
 local sounds = require("__base__/prototypes/entity/sounds")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 -- mark default oil ref to be upgradeable to oil-refinery-2
 local oilrefinery = data.raw["assembling-machine"]["oil-refinery"]
@@ -24,6 +25,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-oil-refinery",
     order = "b[oil-refinery]-b",
     place_result = "angels-oil-refinery-2",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -205,6 +209,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-oil-refinery",
     order = "b[oil-refinery]-c",
     place_result = "angels-oil-refinery-3",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {
@@ -386,6 +393,9 @@ data:extend({
     subgroup = "angels-petrochem-buildings-oil-refinery",
     order = "b[oil-refinery]-d",
     place_result = "angels-oil-refinery-4",
+    inventory_move_sound = item_sounds.mechanical_large_inventory_move,
+    pick_sound = item_sounds.mechanical_large_inventory_pickup,
+    drop_sound = item_sounds.mechanical_large_inventory_move,
     stack_size = 10,
   },
   {

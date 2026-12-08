@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 circuit_connector_definitions["angels-charging-station"] =
   circuit_connector_definitions.create_single(universal_connector_template, {
     variation = 25,
@@ -16,6 +18,9 @@ data:extend({
     order = "a[roboport]-d",
     place_result = "angels-charging-station",
     stack_size = 50,
+    inventory_move_sound = item_sounds.roboport_inventory_move,
+    pick_sound = item_sounds.roboport_inventory_pickup,
+    drop_sound = item_sounds.roboport_inventory_move,
   },
   {
     type = "roboport",

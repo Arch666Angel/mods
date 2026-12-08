@@ -433,6 +433,8 @@ circuit_connector_definitions["angels-induction-furnace"] =
     },
   })
 
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "item",
@@ -448,6 +450,9 @@ data:extend({
     order = "a[induction-furnace]",
     place_result = "angels-induction-furnace",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -506,6 +511,9 @@ data:extend({
     order = "b[induction-furnace-2]",
     place_result = "angels-induction-furnace-2",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -564,6 +572,9 @@ data:extend({
     order = "c[induction-furnace-3]",
     place_result = "angels-induction-furnace-3",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",
@@ -622,6 +633,9 @@ data:extend({
     order = "d[induction-furnace-4]",
     place_result = "angels-induction-furnace-4",
     stack_size = 10,
+    inventory_move_sound = item_sounds.mechanical_inventory_move,
+    pick_sound = item_sounds.mechanical_inventory_pickup,
+    drop_sound = item_sounds.mechanical_inventory_move,
   },
   {
     type = "assembling-machine",

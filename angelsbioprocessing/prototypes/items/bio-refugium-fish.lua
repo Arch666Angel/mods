@@ -1,3 +1,5 @@
+local item_sounds = require("__base__.prototypes.item_sounds")
+
 data:extend({
   {
     type = "fluid",
@@ -63,6 +65,9 @@ data:extend({
     subgroup = "angels-bio-fish",
     order = "ab",
     stack_size = 100,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "capsule",
@@ -95,6 +100,9 @@ data:extend({
     subgroup = "angels-bio-fish",
     order = "ac",
     stack_size = 100,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   {
     type = "capsule",
@@ -127,6 +135,9 @@ data:extend({
     subgroup = "angels-bio-fish",
     order = "ad",
     stack_size = 100,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
   -----------------------------------------------------------------------------
   -- PROCESSING ---------------------------------------------------------------
@@ -169,5 +180,8 @@ data:extend({
     subgroup = "angels-bio-fish",
     order = "dc",
     stack_size = 200,
+    inventory_move_sound = item_sounds.raw_fish_inventory_move,
+    pick_sound = item_sounds.raw_fish_inventory_pickup,
+    drop_sound = item_sounds.raw_fish_inventory_move,
   },
 })
