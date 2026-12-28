@@ -4,6 +4,7 @@ Date: ???
   Bugfixes:
     - Fixed stack overflow in add_recipe_category (1335)
     - Fixed recipes that list the same product more than once losing some of it
+    - Fixed migration function using entities after replacing them, and not keeping their direction, mirroring and quality
   Changes:
     - Add missing item sounds (1223)
 ---------------------------------------------------------------------------------------------------

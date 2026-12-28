@@ -278,6 +278,9 @@ function angelsmods.migration.replace_entity(entities_to_check, items_to_replace
         entity.surface.create_entity({
           name = newEntityPrototype.name,
           position = entity.position,
+          direction = entity.direction,
+          mirror = entity.mirroring,
+          quality = entity.quality,
           force = entity.force,
           fast_replace = true,
           spill = false,
@@ -312,10 +315,11 @@ function angelsmods.migration.replace_item(entities_to_check, items_to_replace)
   angelsmods.migration.replace_belt_content(entities_to_check, items_to_replace)
   angelsmods.migration.replace_inserter_content(entities_to_check, items_to_replace)
   angelsmods.migration.replace_signals(entities_to_check, items_to_replace)
-  angelsmods.migration.replace_entity(entities_to_check, items_to_replace)
   angelsmods.migration.replace_currently_burning(entities_to_check, items_to_replace)
   angelsmods.migration.replace_logistics_slot(entities_to_check, items_to_replace)
   angelsmods.migration.replace_filter(entities_to_check, items_to_replace)
+  -- Has to be last, as the replaced entities are no longer valid
+  angelsmods.migration.replace_entity(entities_to_check, items_to_replace)
 end
 
 function angelsmods.migration.replace_quick_bar_slot(items_to_replace)
