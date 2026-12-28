@@ -1,6 +1,8 @@
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.4
 Date: ???
+  Bugfixes:
+    - Fixed Mixed-oxide (MOX) fuel cell reprocessing missing the 95% chance to give a 2nd Americium-241
   Changes:
     - Add missing item sounds (1223)
 ---------------------------------------------------------------------------------------------------

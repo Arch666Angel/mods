@@ -176,6 +176,7 @@ data:extend({
         type = "item",
         name = "angels-alien-fish-3-raw",
         amount = 1,
+        independent_probability = 0.85,
         ignored_by_productivity = 1,
         ignored_by_stats = 1,
         show_details_in_recipe_tooltip = false,

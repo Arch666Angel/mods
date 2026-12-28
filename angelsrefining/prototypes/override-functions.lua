@@ -728,12 +728,17 @@ local function adjust_recipe(recipe) -- check a recipe for basic adjustments bas
     local st = parent[subtable]
     if st then
       local replace = {}
-      for _, item in pairs(st) do
-        local new = substitution_table[substitution_type][item.name]
+      local old_names = {}
+      for i, item in pairs(st) do
+        local old_name = item.name
+        local new = substitution_table[substitution_type][old_name]
         if new then
           item.name = new
         end
-        if replace[item.name] then
+        if replace[item.name] and subtable == "results" and old_names[item.name] == old_name then
+          -- recipes can list the same product more than once, only merge duplicates caused by a substitution
+          replace[item.name .. "-" .. i] = item
+        elseif replace[item.name] then
           if item.independent_probability then
             if replace[item.name].independent_probability and replace[item.name].independent_probability ~= item.independent_probability then
               --update independent_probability if it exists in both cases
@@ -747,6 +752,7 @@ local function adjust_recipe(recipe) -- check a recipe for basic adjustments bas
           end
         else
           replace[item.name] = item
+          old_names[item.name] = old_name
         end
       end
       parent[subtable] = {}

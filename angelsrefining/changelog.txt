@@ -3,6 +3,7 @@ Version: 2.1.4
 Date: ???
   Bugfixes:
     - Fixed stack overflow in add_recipe_category (1335)
+    - Fixed recipes that list the same product more than once losing some of it
   Changes:
     - Add missing item sounds (1223)
 ---------------------------------------------------------------------------------------------------
