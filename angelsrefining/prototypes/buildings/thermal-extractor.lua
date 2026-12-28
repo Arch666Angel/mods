@@ -130,7 +130,7 @@ data:extend({
     }, 2, angelsmods.refining.number_tint),
     flags = { "placeable-neutral", "player-creation" },
     collision_mask = angelsmods.functions.set_building_collision_mask("asm", { "elevated_rail" }),
-    minable = { mining_time = 1, result = "angels-thermal-extractor" },
+    minable = { mining_time = 0.5, result = "angels-thermal-extractor" },
     resource_categories = { "angels-fissure" },
     max_health = 100,
     corpse = "big-remnants",

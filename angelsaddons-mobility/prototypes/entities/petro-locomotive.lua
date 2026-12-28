@@ -35,7 +35,7 @@ funcs.generate_train_entities({
   icon = "__angelsaddons-mobility-graphics-petro__/graphics/icons/petro-locomotive.png",
   icon_size = 64,
   flags = { "placeable-neutral", "player-creation", "placeable-off-grid" },
-  minable = { mining_time = 1, result = "angels-petro-locomotive" },
+  minable = { mining_time = 0.5, result = "angels-petro-locomotive" },
   mined_sound = { filename = "__core__/sound/deconstruct-medium.ogg" },
   max_health = 2500,
   corpse = "medium-remnants",

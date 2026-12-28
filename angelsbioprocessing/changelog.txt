@@ -5,6 +5,7 @@ Date: ???
     - Fixed Santa ray petting only returning 1 of the 4 Santa rays. It now returns 3, plus an 85% chance of the 4th
   Changes:
     - Add missing item sounds (1223)
+    - Changed entity mining times to match the equivalent vanilla entities (1342)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.2
 Date: 27.09.2026

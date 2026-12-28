@@ -36,7 +36,7 @@ funcs.generate_train_entities({
   icon_size = 64,
   flags = { "placeable-neutral", "player-creation", "placeable-off-grid" },
   capacity = mods["angelspetrochem"] and 80000 or 50000,
-  minable = { mining_time = 1, result = "angels-petro-oil-wagon" },
+  minable = { mining_time = 0.5, result = "angels-petro-oil-wagon" },
   mined_sound = { filename = "__core__/sound/deconstruct-medium.ogg" },
   max_health = 600,
   corpse = "medium-remnants",

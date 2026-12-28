@@ -20,7 +20,7 @@ data:extend({
     icon = "__angelspetrochemgraphics__/graphics/icons/heavy-pump.png",
     icon_size = 32,
     flags = { "placeable-neutral", "player-creation" },
-    minable = { mining_time = 1, result = "heavy-pump" },
+    minable = { mining_time = 0.2, result = "heavy-pump" },
     fast_replaceable_group = "heavy-pump",
     max_health = 300,
     corpse = "big-remnants",

@@ -50,7 +50,7 @@ local barreling_pump = {
   icon = "__angelsrefininggraphics__/graphics/icons/barreling-pump.png",
   icon_size = 32,
   flags = { "placeable-neutral", "player-creation" },
-  minable = { mining_time = 1, result = "angels-barreling-pump" },
+  minable = { mining_time = 0.2, result = "angels-barreling-pump" },
   fast_replaceable_group = "angels-barreling-pump",
   max_health = 300,
   corpse = "big-remnants",

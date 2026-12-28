@@ -36,7 +36,7 @@ data:extend({
     icon = "__angelsaddons-cab__/graphics/icons/crawler-icon.png",
     icon_size = 32,
     flags = { "placeable-neutral", "player-creation", "placeable-off-grid" },
-    minable = { mining_time = 1, result = "angels-crawler" },
+    minable = { mining_time = 0.5, result = "angels-crawler" },
     max_health = 3500,
     corpse = "medium-remnants",
     dying_explosion = "medium-explosion",

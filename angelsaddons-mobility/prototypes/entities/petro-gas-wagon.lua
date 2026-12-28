@@ -35,7 +35,7 @@ funcs.generate_train_entities({
   icon = "__angelsaddons-mobility-graphics-petro__/graphics/icons/petro-gas-wagon.png",
   icon_size = 64,
   flags = { "placeable-neutral", "player-creation", "placeable-off-grid" },
-  minable = { mining_time = 1, result = "angels-petro-gas-wagon" },
+  minable = { mining_time = 0.5, result = "angels-petro-gas-wagon" },
   mined_sound = { filename = "__core__/sound/deconstruct-medium.ogg" },
   max_health = 600,
   capacity = mods["angelspetrochem"] and 80000 or 50000,

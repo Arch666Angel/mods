@@ -5,6 +5,7 @@ Date: ???
     - Fixed Mixed-oxide (MOX) fuel cell reprocessing missing the 95% chance to give a 2nd Americium-241
   Changes:
     - Add missing item sounds (1223)
+    - Changed entity mining times to match the equivalent vanilla entities (1342)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.3
 Date: 27.09.2026

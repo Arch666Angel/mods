@@ -97,7 +97,7 @@ data:extend({
     icon = "__angelsaddons-cab__/graphics/icons/cab-icon.png",
     icon_size = 32,
     flags = { "placeable-player", "player-creation", "placeable-off-grid" },
-    minable = { mining_time = 1, result = "angels-cab" },
+    minable = { mining_time = 0.5, result = "angels-cab" },
     max_health = 5000,
     corpse = "medium-remnants",
     dying_explosion = "medium-explosion",

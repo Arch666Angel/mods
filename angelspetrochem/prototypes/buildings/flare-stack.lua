@@ -21,7 +21,7 @@ data:extend({
     icon_size = 64,
     flags = { "placeable-neutral", "placeable-player", "player-creation" },
     collision_mask = angelsmods.functions.set_building_collision_mask("furnace", { "elevated_rail" }),
-    minable = { mining_time = 1, result = "angels-flare-stack" },
+    minable = { mining_time = 0.1, result = "angels-flare-stack" },
     max_health = 100,
     fast_replaceable_group = "angels-flare-stack",
     corpse = "small-remnants",

@@ -5,6 +5,7 @@ Date: ???
     - Reduced clay brick mining time (1333)
   Changes:
     - Add missing item sounds (1223)
+    - Changed entity mining times to match the equivalent vanilla entities (1342)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.1
 Date: 28.07.2026

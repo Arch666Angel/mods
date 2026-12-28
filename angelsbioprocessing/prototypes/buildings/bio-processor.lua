@@ -48,7 +48,7 @@ data:extend({
     icon = "__angelsbioprocessinggraphics__/graphics/icons/bio-processor.png",
     icon_size = 32,
     flags = { "placeable-neutral", "player-creation" },
-    minable = { mining_time = 1, result = "angels-bio-processor" },
+    minable = { mining_time = 0.2, result = "angels-bio-processor" },
     max_health = 300,
     corpse = "big-remnants",
     dying_explosion = "medium-explosion",

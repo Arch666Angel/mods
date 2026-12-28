@@ -21,7 +21,7 @@ data:extend({
     icon = "__angelspetrochemgraphics__/graphics/icons/valve-inspector.png",
     icon_size = 32,
     flags = { "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-valve-inspector" },
+    minable = { mining_time = 0.1, result = "angels-valve-inspector" },
     max_health = 100,
     corpse = "small-remnants",
     resistances = {
@@ -110,7 +110,7 @@ data:extend({
     icon = "__angelspetrochemgraphics__/graphics/icons/valve-return.png",
     icon_size = 32,
     flags = { "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-valve-one-way" },
+    minable = { mining_time = 0.1, result = "angels-valve-one-way" },
     max_health = 100,
     corpse = "small-remnants",
     resistances = {
@@ -194,7 +194,7 @@ data:extend({
     icon = "__angelspetrochemgraphics__/graphics/icons/valve-overflow.png",
     icon_size = 32,
     flags = { "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-valve-overflow" },
+    minable = { mining_time = 0.1, result = "angels-valve-overflow" },
     max_health = 100,
     corpse = "small-remnants",
     resistances = {
@@ -279,7 +279,7 @@ data:extend({
     icon = "__angelspetrochemgraphics__/graphics/icons/valve-underflow.png",
     icon_size = 32,
     flags = { "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-valve-top-up" },
+    minable = { mining_time = 0.1, result = "angels-valve-top-up" },
     max_health = 100,
     corpse = "small-remnants",
     resistances = {

@@ -28,7 +28,7 @@ data:extend({
     icon = "__angelsaddons-bots__/graphics/icons/charging-station-icon.png",
     icon_size = 32,
     flags = { "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-charging-station" },
+    minable = { mining_time = 0.1, result = "angels-charging-station" },
     fast_replaceable_group = "roboport",
     max_health = 500,
     corpse = "small-remnants",

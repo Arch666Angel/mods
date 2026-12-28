@@ -36,7 +36,7 @@ funcs.generate_train_entities({
   icon_size = 64,
   flags = { "placeable-neutral", "player-creation", "placeable-off-grid" },
   inventory_size = 60,
-  minable = { mining_time = 1, result = "angels-crawler-robot-wagon" },
+  minable = { mining_time = 0.5, result = "angels-crawler-robot-wagon" },
   mined_sound = { filename = "__core__/sound/deconstruct-medium.ogg" },
   max_health = 1000,
   corpse = "medium-remnants",

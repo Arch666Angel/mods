@@ -3,6 +3,7 @@ Version: 2.1.1
 Date: ???
   Changes:
     - Add missing item sounds (1223)
+    - Changed entity mining times to match the equivalent vanilla entities (1342)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.0
 Date: 12.07.2026

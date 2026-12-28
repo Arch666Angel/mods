@@ -12,7 +12,7 @@ data:extend({
     flags = { "placeable-neutral", "placeable-off-grid", "breaths-air" },
     minable = {
       mining_particle = "wooden-particle",
-      mining_time = 1,
+      mining_time = 0.55,
       result = "angels-bio-puffer-egg-1",
       count = 2,
     },

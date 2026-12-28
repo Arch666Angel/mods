@@ -27,7 +27,7 @@ data:extend({
     flags = { "placeable-neutral", "placeable-off-grid", "breaths-air" },
     minable = {
       mining_particle = "wooden-particle",
-      mining_time = 1,
+      mining_time = 0.55,
       results = {
         { type = "item", name = "wood", amount = 100 },
         { type = "item", name = "angels-temperate-tree", amount = 1 },
@@ -88,7 +88,7 @@ data:extend({
     flags = { "placeable-neutral", "placeable-off-grid", "breaths-air" },
     minable = {
       mining_particle = "wooden-particle",
-      mining_time = 1,
+      mining_time = 0.55,
       results = {
         { type = "item", name = "wood", amount = 100 },
         { type = "item", name = "angels-swamp-tree", amount = 1 },
@@ -155,7 +155,7 @@ data:extend({
     flags = { "placeable-neutral", "placeable-off-grid", "breaths-air" },
     minable = {
       mining_particle = "wooden-particle",
-      mining_time = 1,
+      mining_time = 0.55,
       results = {
         { type = "item", name = "wood", amount = 100 },
         { type = "item", name = "angels-desert-tree", amount = 1 },

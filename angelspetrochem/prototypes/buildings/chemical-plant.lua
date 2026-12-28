@@ -82,7 +82,7 @@ chemical_plant.icons = angelsmods.functions.add_number_icon_layer({
     icon_size = 32,
   },
 }, 1, angelsmods.petrochem.number_tint)
-chemical_plant.minable = { mining_time = 0.5, result = "chemical-plant" }
+chemical_plant.minable = { mining_time = 0.1, result = "chemical-plant" }
 chemical_plant.max_health = 300
 chemical_plant.corpse = "big-remnants"
 chemical_plant.dying_explosion = "medium-explosion"
@@ -208,7 +208,7 @@ data:extend({
       },
     }, 2, angelsmods.petrochem.number_tint),
     flags = { "placeable-neutral", "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-chemical-plant-2" },
+    minable = { mining_time = 0.1, result = "angels-chemical-plant-2" },
     use_mirroring = true,
     max_health = 300,
     corpse = "big-remnants",
@@ -338,7 +338,7 @@ data:extend({
       },
     }, 3, angelsmods.petrochem.number_tint),
     flags = { "placeable-neutral", "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-chemical-plant-3" },
+    minable = { mining_time = 0.1, result = "angels-chemical-plant-3" },
     use_mirroring = true,
     max_health = 300,
     corpse = "big-remnants",
@@ -468,7 +468,7 @@ data:extend({
       },
     }, 4, angelsmods.petrochem.number_tint),
     flags = { "placeable-neutral", "placeable-player", "player-creation" },
-    minable = { mining_time = 0.5, result = "angels-chemical-plant-4" },
+    minable = { mining_time = 0.1, result = "angels-chemical-plant-4" },
     use_mirroring = true,
     max_health = 300,
     corpse = "big-remnants",

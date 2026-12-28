@@ -32,7 +32,7 @@ function angelsmods.functions.modify_trees()
       if tree.minable.result == "wood" and tree.minable.count == 4 then
         tree.minable = {
           mining_particle = "wooden-particle",
-          mining_time = 1.5,
+          mining_time = tree.minable.mining_time,
           results = { { type = "item", name = "wood", amount_min = 1, amount_max = 6 } },
         }
       end

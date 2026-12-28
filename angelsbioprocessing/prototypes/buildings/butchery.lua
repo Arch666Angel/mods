@@ -48,7 +48,7 @@ data:extend({
     icon = "__angelsbioprocessinggraphics__/graphics/icons/bio-butchery.png",
     icon_size = 32,
     flags = { "placeable-neutral", "placeable-player", "player-creation" },
-    minable = { mining_time = 1, result = "angels-bio-butchery" },
+    minable = { mining_time = 0.2, result = "angels-bio-butchery" },
     max_health = 100,
     fast_replaceable_group = "angels-bio-butchery",
     corpse = "small-remnants",

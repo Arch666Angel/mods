@@ -58,7 +58,7 @@ data:extend({
       },
     },
     flags = { "placeable-neutral", "placeable-player", "player-creation" },
-    minable = { mining_time = 1, result = "angels-clarifier" },
+    minable = { mining_time = 0.2, result = "angels-clarifier" },
     max_health = 100,
     fast_replaceable_group = "angels-clarifier",
     corpse = "small-remnants",

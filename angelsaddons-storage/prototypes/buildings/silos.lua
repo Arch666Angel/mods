@@ -33,7 +33,7 @@ if angelsmods.addons.storage.silos or angelsmods.addons.storage.oresilos then
       icon_size = 32,
       flags = { "placeable-neutral", "player-creation" },
       collision_mask = angelsmods.functions.set_building_collision_mask("container", { "elevated_rail" }),
-      minable = { mining_time = 1, result = "angels-silo" },
+      minable = { mining_time = 0.2, result = "angels-silo" },
       max_health = 300,
       corpse = "small-remnants",
       open_sound = { filename = "__base__/sound/metallic-chest-open.ogg", volume = 0.65 },
@@ -106,6 +106,7 @@ if angelsmods.addons.storage.silos then
     cont_add.type = "logistic-container"
     cont_add.icon = "__angelsaddons-storage__/graphics/icons/silo-log-" .. name .. ".png"
     cont_add.picture.filename = "__angelsaddons-storage__/graphics/entity/silo-log-" .. name .. ".png"
+    cont_add.minable.mining_time = 0.1
     cont_add.minable.result = "angels-silo-" .. stat.mode
     cont_add.logistic_mode = stat.mode
     if stat.slots then
