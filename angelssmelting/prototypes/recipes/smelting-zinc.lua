@@ -24,14 +24,14 @@ data:extend({
     name = "angels-pellet-zinc",
     categories = { "angels-pellet-pressing-2" },
     subgroup = "angels-zinc",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-zinc", amount = 3 },
+      { type = "item", name = "angels-processed-zinc", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-zinc", amount = 4 },
+      { type = "item", name = "angels-pellet-zinc", amount = 6 },
     },
     main_product = "angels-pellet-zinc",
     order = "c[pellet-zinc]",

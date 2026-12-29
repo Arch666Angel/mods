@@ -23,14 +23,14 @@ data:extend({
     name = "angels-pellet-iron",
     categories = { "angels-pellet-pressing" },
     subgroup = "angels-iron",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-iron", amount = 3 },
+      { type = "item", name = "angels-processed-iron", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-iron", amount = 4 },
+      { type = "item", name = "angels-pellet-iron", amount = 6 },
     },
     order = "c[pellet-iron]",
   },

@@ -25,14 +25,14 @@ data:extend({
     name = "angels-pellet-silver",
     categories = { "angels-pellet-pressing-2" },
     subgroup = "angels-silver",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-silver", amount = 3 },
+      { type = "item", name = "angels-processed-silver", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-silver", amount = 4 },
+      { type = "item", name = "angels-pellet-silver", amount = 6 },
     },
     order = "c[pellet-silver]",
   },

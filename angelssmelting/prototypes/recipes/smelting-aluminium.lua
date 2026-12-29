@@ -23,14 +23,14 @@ data:extend({
     name = "angels-pellet-aluminium",
     categories = { "angels-pellet-pressing-2" },
     subgroup = "angels-aluminium",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-aluminium", amount = 3 },
+      { type = "item", name = "angels-processed-aluminium", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-aluminium", amount = 4 },
+      { type = "item", name = "angels-pellet-aluminium", amount = 6 },
     },
     order = "c[pellet-aluminium]",
   },

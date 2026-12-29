@@ -24,14 +24,14 @@ data:extend({
     name = "angels-pellet-gold",
     categories = { "angels-pellet-pressing-3" },
     subgroup = "angels-gold",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-gold", amount = 3 },
+      { type = "item", name = "angels-processed-gold", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-gold", amount = 4 },
+      { type = "item", name = "angels-pellet-gold", amount = 6 },
     },
     main_product = "angels-pellet-gold",
     order = "c[pellet-gold]",

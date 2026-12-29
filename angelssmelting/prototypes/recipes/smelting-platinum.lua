@@ -27,14 +27,14 @@ data:extend({
     localised_name = { "item-name.angels-pellet-platinum" },
     categories = { "angels-pellet-pressing-4" },
     subgroup = "angels-platinum",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-platinum", amount = 3 },
+      { type = "item", name = "angels-processed-platinum", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-platinum", amount = 4 },
+      { type = "item", name = "angels-pellet-platinum", amount = 6 },
     },
     order = "c[pellet-platinum]",
   },

@@ -8,6 +8,7 @@ Date: ???
     - Add missing item sounds (1223)
     - Changed entity mining times to match the equivalent vanilla entities (1342)
     - Removed unnecessary technology prerequisites (1343)
+    - Rebalanced metal ore pellet recipes from 3 processed ore -> 4 pellets to 4 -> 6, increasing tier 3 smelting yields by 12.5% (1344)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.1
 Date: 28.07.2026

@@ -24,14 +24,14 @@ data:extend({
     name = "angels-pellet-copper",
     categories = { "angels-pellet-pressing" },
     subgroup = "angels-copper",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-copper", amount = 3 },
+      { type = "item", name = "angels-processed-copper", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-copper", amount = 4 },
+      { type = "item", name = "angels-pellet-copper", amount = 6 },
     },
     order = "c[pellet-copper]",
   },

@@ -23,14 +23,14 @@ data:extend({
     name = "angels-pellet-titanium",
     categories = { "angels-pellet-pressing-3" },
     subgroup = "angels-titanium",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-titanium", amount = 3 },
+      { type = "item", name = "angels-processed-titanium", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-titanium", amount = 4 },
+      { type = "item", name = "angels-pellet-titanium", amount = 6 },
     },
     order = "c[pellet-titanium]",
   },

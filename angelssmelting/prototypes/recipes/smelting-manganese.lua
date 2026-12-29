@@ -23,14 +23,14 @@ data:extend({
     name = "angels-pellet-manganese",
     categories = { "angels-pellet-pressing" },
     subgroup = "angels-manganese",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-manganese", amount = 3 },
+      { type = "item", name = "angels-processed-manganese", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-manganese", amount = 4 },
+      { type = "item", name = "angels-pellet-manganese", amount = 6 },
     },
     order = "c[pellet-manganese]",
   },

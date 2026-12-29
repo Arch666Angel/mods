@@ -25,14 +25,14 @@ data:extend({
     name = "angels-pellet-chrome",
     categories = { "angels-pellet-pressing-4" },
     subgroup = "angels-chrome",
-    energy_required = 2,
+    energy_required = 3,
     enabled = false,
     auto_recycle = false,
     ingredients = {
-      { type = "item", name = "angels-processed-chrome", amount = 3 },
+      { type = "item", name = "angels-processed-chrome", amount = 4 },
     },
     results = {
-      { type = "item", name = "angels-pellet-chrome", amount = 4 },
+      { type = "item", name = "angels-pellet-chrome", amount = 6 },
     },
     order = "c[pellet-chrome]",
   },
