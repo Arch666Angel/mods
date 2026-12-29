@@ -5,6 +5,9 @@ local function copyGrid(name, tile_data)
   local grid = table.deepcopy(data.raw.tile["tutorial-grid"])
   grid.name = "angels-tile-" .. name
   grid.needs_correction = false
+  -- The tutorial grid is hidden
+  grid.hidden = nil
+  grid.subgroup = "artificial-tiles"
   grid.minable = { mining_time = 0.1, result = "angels-" .. name }
 
   local concrete = data.raw.tile["concrete"]
@@ -20,11 +23,13 @@ end
 
 data:extend({
   copyGrid("concrete-brick", {
+    order = "a[artificial]-b[tier-2]-d[concrete-brick]",
     walking_speed_modifier = 1.50,
     decorative_removal_probability = 0.33, --0.25,
     layer = 61,
   }),
   copyGrid("reinforced-concrete-brick", {
+    order = "a[artificial]-c[tier-3]-d[reinforced-concrete-brick]",
     walking_speed_modifier = 1.55,
     decorative_removal_probability = 1.00, --0.25,
     layer = 64,

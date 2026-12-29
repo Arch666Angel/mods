@@ -3,6 +3,7 @@ Version: 2.1.2
 Date: ???
   Bugfixes:
     - Reduced clay brick mining time (1333)
+    - Fixed Concrete brick and Reinforced concrete brick tiles being hidden
   Changes:
     - Add missing item sounds (1223)
     - Changed entity mining times to match the equivalent vanilla entities (1342)
