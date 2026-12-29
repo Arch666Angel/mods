@@ -8,8 +8,7 @@ data:extend({
     icon_size = 256,
     prerequisites = {
       "angels-ore-leaching",
-      --"angels-metallurgy-3",
-      "angels-ore-processing-2",
+      "angels-metallurgy-3",
       "angels-coal-processing",
       "angels-stone-smelting-1",
     },

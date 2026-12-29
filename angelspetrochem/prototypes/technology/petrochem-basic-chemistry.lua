@@ -125,8 +125,8 @@ data:extend({
     icons = angelsmods.functions.create_gas_tech_icon("OHH"),
     prerequisites = {
       "angels-sulfur-processing-2",
-      "angels-water-treatment-4",
-      "angels-advanced-chemistry-4",
+      "angels-steam-cracking-1",
+      "production-science-pack",
       mods["angelssmelting"] and "angels-cooling" or "angels-basic-chemistry-2",
     },
     effects = {
@@ -177,7 +177,7 @@ data:extend({
     icons = angelsmods.functions.create_gas_tech_icon("OHH"),
     prerequisites = {
       "angels-water-chemistry-1",
-      "angels-electric-boiler-2",
+      "angels-electric-boiler",
       "angels-basic-chemistry-3",
       "utility-science-pack",
     },
@@ -786,7 +786,6 @@ data:extend({
     icon = "__angelspetrochemgraphics__/graphics/technology/sodium-tech.png",
     icon_size = 128,
     prerequisites = {
-      "angels-chlorine-processing-3",
       "angels-coal-processing-3",
       "angels-nitrogen-processing-2",
       "production-science-pack",

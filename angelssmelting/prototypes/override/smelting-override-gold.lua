@@ -138,4 +138,5 @@ if angelsmods.trigger.smelting_products["gold"].powder then
 else
   angelsmods.functions.hide("angels-powder-gold")
   OV.disable_recipe({ "angels-powder-gold" })
+  OV.remove_prereq("angels-gold-smelting-2", "angels-powder-metallurgy-4")
 end

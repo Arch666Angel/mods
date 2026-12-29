@@ -194,6 +194,8 @@ end
 -------------------------------------------------------------------------------
 if mods["bobplates"] then
   OV.add_prereq("angels-slag-processing-2", "bob-aluminium-processing")
+  OV.add_prereq("angels-thermal-water-extraction-2", "bob-aluminium-processing")
+  OV.add_prereq("angels-thermal-water-extraction-2", "bob-brass-processing")
   OV.add_prereq("angels-water-treatment-3", "bob-aluminium-processing")
   OV.add_prereq("angels-slag-processing-3", "bob-titanium-processing")
   OV.add_prereq("angels-water-treatment-4", "bob-titanium-processing")

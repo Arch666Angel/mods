@@ -6,6 +6,7 @@ Date: ???
   Changes:
     - Add missing item sounds (1223)
     - Changed entity mining times to match the equivalent vanilla entities (1342)
+    - Removed unnecessary technology prerequisites (1343)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.3
 Date: 27.09.2026

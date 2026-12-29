@@ -81,7 +81,7 @@ data:extend({
     icon_size = 128,
     order = "c-a",
     prerequisites = {
-      "angels-bio-farm-1",
+      "angels-gardens",
       "logistic-science-pack",
     },
     effects = {
@@ -116,7 +116,6 @@ data:extend({
     prerequisites = {
       "angels-stone-smelting-2",
       "angels-bio-farm-alien",
-      "angels-bio-paper-1",
       "chemical-science-pack",
     },
     effects = {
@@ -862,7 +861,7 @@ data:extend({
     order = "c-a",
     prerequisites = {
       "angels-bio-pressing-fish-1",
-      "angels-bio-pressing-2",
+      "angels-slag-processing-2",
     },
     effects = {
       {

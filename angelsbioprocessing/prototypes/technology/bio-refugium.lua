@@ -196,7 +196,6 @@ data:extend({
     order = "c-a",
     prerequisites = {
       "angels-bio-refugium-puffer-1",
-      "angels-advanced-chemistry-3",
     },
     effects = {
       {

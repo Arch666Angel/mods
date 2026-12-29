@@ -91,7 +91,7 @@ data:extend({
       --"angels-metallurgy-4",
       "angels-strand-casting-3",
       "angels-titanium-smelting-1",
-      "angels-manganese-smelting-3",
+      "angels-manganese-smelting-1",
       "angels-nickel-smelting-2",
     },
     effects = {
@@ -168,7 +168,7 @@ data:extend({
       "angels-strand-casting-4",
       "angels-titanium-casting-2",
       "angels-tin-smelting-3",
-      "angels-aluminium-smelting-3",
+      "angels-aluminium-smelting-1",
       "angels-chrome-smelting-1",
       "angels-cobalt-smelting-2",
     },

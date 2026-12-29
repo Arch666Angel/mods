@@ -335,7 +335,7 @@ data:extend({
     order = "c-a",
     prerequisites = {
       "angels-bio-processing-alien-2",
-      "angels-bio-refugium-puffer-2",
+      "angels-bio-refugium-hatchery",
       "angels-bio-processing-crystal-splinter-1",
       "angels-ore-advanced-floatation",
       "angels-slag-processing-2",
@@ -390,7 +390,6 @@ data:extend({
     prerequisites = {
       "angels-bio-processing-alien-2",
       "angels-bio-processing-crystal-shard-1",
-      "angels-bio-processing-crystal-splinter-2",
       "angels-geode-processing-2",
     },
     effects = {

@@ -664,7 +664,7 @@ data:extend({
     energy_required = 100,
     ingredients = {
       { type = "item", name = "angels-token-bio", amount = 1 },
-      { type = "item", name = "angels-solid-wood-pulp", amount = 5 },
+      { type = "item", name = "angels-solid-alienated-fertilizer", amount = 1 },
       { type = "fluid", name = "angels-water-mineralized", amount = 50 },
     },
     results = {

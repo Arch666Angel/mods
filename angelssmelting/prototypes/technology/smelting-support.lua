@@ -41,7 +41,7 @@ data:extend({
     prerequisites = {
       "angels-metallurgy-1",
       "angels-stone-smelting-1",
-      "advanced-material-processing",
+      "steel-processing",
     },
     effects = {
       {
@@ -609,9 +609,9 @@ data:extend({
     icon = "__angelssmeltinggraphics__/graphics/technology/coolant-tech.png",
     icon_size = 128,
     prerequisites = {
-      "advanced-material-processing",
       "angels-stone-smelting-1",
       "angels-water-treatment",
+      "steel-processing",
     },
     effects = {
       {

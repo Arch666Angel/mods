@@ -519,7 +519,8 @@ data:extend({
     icon = "__angelsrefininggraphics__/graphics/technology/thermal-extractor.png",
     icon_size = 128,
     prerequisites = {
-      "angels-water-treatment-2",
+      "logistic-science-pack",
+      "steel-processing",
     },
     effects = {
       {
@@ -544,7 +545,8 @@ data:extend({
     icon_size = 128,
     prerequisites = {
       "angels-thermal-water-extraction",
-      "angels-advanced-ore-refining-2",
+      "advanced-circuit",
+      "chemical-science-pack",
     },
     effects = {
       {

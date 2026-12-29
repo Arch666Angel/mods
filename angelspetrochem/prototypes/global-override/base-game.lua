@@ -30,6 +30,8 @@ OV.disable_recipe({ "coal-liquefaction" })
 OV.disable_recipe({ "plastic-bar" })
 
 -- Balance/fix rocket fuel
+OV.remove_prereq("rocket-fuel", "advanced-oil-processing")
+OV.remove_prereq("rocket-fuel", "angels-advanced-oil-processing")
 OV.add_prereq("rocket-fuel", "angels-nitrogen-processing-4")
 OV.add_unlock("rocket-fuel", "angels-rocket-oxidizer-capsule")
 OV.add_unlock("rocket-fuel", "angels-rocket-fuel-capsule")

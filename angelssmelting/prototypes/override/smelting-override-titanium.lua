@@ -37,7 +37,7 @@ if angelsmods.trigger.smelting_products["titanium"].ingot then
     then
       OV.disable_recipe({ "angels-liquid-molten-titanium-4" })
       OV.remove_prereq("angels-titanium-casting-3", "angels-tin-smelting-3")
-      OV.remove_prereq("angels-titanium-casting-3", "angels-aluminium-smelting-3")
+      OV.remove_prereq("angels-titanium-casting-3", "angels-aluminium-smelting-1")
       OV.patch_recipes({
         {
           name = "angels-liquid-molten-titanium-5",
@@ -117,4 +117,5 @@ if angelsmods.trigger.smelting_products["titanium"].powder then
 else
   angelsmods.functions.hide("angels-powder-titanium")
   OV.disable_recipe({ "angels-powder-titanium" })
+  OV.remove_prereq("angels-titanium-smelting-2", "angels-powder-metallurgy-4")
 end

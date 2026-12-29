@@ -93,7 +93,7 @@ data:extend({
       --"angels-metallurgy-4",
       "angels-ore-processing-3",
       "angels-silicon-smelting-2",
-      "angels-aluminium-smelting-2",
+      "angels-aluminium-smelting-1",
     },
     effects = {
       {

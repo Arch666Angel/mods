@@ -87,7 +87,7 @@ data:extend({
       --"angels-metallurgy-5",
       "angels-strand-casting-4",
       "angels-platinum-smelting-1",
-      "angels-copper-casting-3",
+      "angels-copper-smelting-1",
     },
     effects = {
       {

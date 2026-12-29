@@ -94,6 +94,10 @@ if mods["bobassembly"] then
     },
   })
 
+  -- Assembling machine 6 no longer uses a speed module
+  OV.remove_prereq("automation-6", "bob-speed-module-4")
+  OV.remove_prereq("automation-6", "speed-module-3")
+
   -- ELECTRONICS ASSEMBLING MACHINES
 
   if settings.startup["bobmods-assembly-electronicmachines"].value then

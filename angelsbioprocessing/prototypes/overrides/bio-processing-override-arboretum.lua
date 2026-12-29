@@ -114,14 +114,5 @@ else
     "angels-bio-paper-2",
     "angels-bio-paper-3",
   })
-  OV.patch_recipes({
-    {
-      name = "angels-garden-cultivating",
-      ingredients = { { name = "angels-paste-cellulose", amount = "angels-solid-wood-pulp" } },
-    },
-  })
-  --prereq clean-out
-  OV.remove_prereq("angels-gardens-3", "angels-bio-paper-1")
-  OV.add_prereq("angels-gardens-3", "angels-bio-processing-paste")
   OV.remove_unlock("angels-bio-processing-brown", "angels-solid-alginic-acid")
 end

@@ -137,6 +137,10 @@ if mods["bobplates"] then
   OV.global_replace_technology("bob-nitrogen-processing", "angels-nitrogen-processing-2")
   OV.remove_prereq("bob-ceramics", "bob-nitrogen-processing")
   OV.add_prereq("bob-ceramics", "angels-nitrogen-processing-1")
+  if mods["bobvehicleequipment"] then
+    OV.remove_prereq("bob-vehicle-big-turret-equipment-1", "bob-nitrogen-processing")
+    OV.add_prereq("bob-vehicle-big-turret-equipment-1", "angels-nitrogen-processing-1")
+  end
 
   OV.converter_fluid("bob-nitric-acid", "angels-liquid-nitric-acid")
   OV.converter_fluid("bob-nitrogen-dioxide", "angels-gas-nitrogen-dioxide")

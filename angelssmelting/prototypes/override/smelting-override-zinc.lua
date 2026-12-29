@@ -105,4 +105,5 @@ if angelsmods.trigger.smelting_products["zinc"].powder then
 else
   angelsmods.functions.hide("angels-powder-zinc")
   OV.disable_recipe({ "angels-powder-zinc" })
+  OV.remove_prereq("angels-zinc-smelting-2", "angels-powder-metallurgy-3")
 end
