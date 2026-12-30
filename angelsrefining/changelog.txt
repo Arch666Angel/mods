@@ -5,6 +5,7 @@ Date: ???
     - Fixed stack overflow in add_recipe_category (1335)
     - Fixed recipes that list the same product more than once losing some of it
     - Fixed migration function using entities after replacing them, and not keeping their direction, mirroring and quality
+    - Fixed migration function for quick bar slots not replacing anything
   Changes:
     - Add missing item sounds (1223)
     - Changed entity mining times to match the equivalent vanilla entities (1342)

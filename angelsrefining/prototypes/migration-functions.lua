@@ -334,7 +334,7 @@ function angelsmods.migration.replace_quick_bar_slot(items_to_replace)
       for j = 1, player.quick_bar_width, 1 do
         for _, item_to_replace in pairs(items_to_replace) do
           local slot = player.get_quick_bar_slot(i, j)
-          if slot and (slot.name == item_to_replace[1]) then
+          if slot and slot.filter and (slot.filter.name == item_to_replace[1]) then
             player.set_quick_bar_slot(i, j, item_to_replace[2])
           end
         end
