@@ -122,17 +122,6 @@ local function calculate_science_pack_level()
     end
   end
 
-  if script.active_mods["SeaBlock"] then
-    for pack_name, pack_level in pairs({
-      ["sb-angels-ore3-tool"] = 0,
-      ["sb-algae-brown-tool"] = 0,
-      ["sb-lab-tool"] = 0,
-      ["sb-basic-circuit-board-tool"] = 0,
-    }) do
-      science_pack_level[pack_name] = pack_level
-    end
-  end
-
   if script.active_mods["ScienceCostTweakerM"] then
     science_pack_level["sct-science-pack-0"] = 10
     science_pack_level["sct-bio-science-pack"] = science_pack_level["angels-token-bio"]

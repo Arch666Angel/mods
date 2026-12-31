@@ -582,16 +582,18 @@ local function add_ignores()
     ignored_unlocks["starting"] = {
       items = {
         ["bob-basic-circuit-board"] = true,
-        ["copper-pipe"] = true,
         ["iron-gear-wheel"] = true,
         ["iron-plate"] = true,
-        ["iron-stick"] = true,
         ["pipe"] = true,
-        ["pipe-to-ground"] = true,
-        ["wooden-board"] = true,
+        ["stone"] = true,
       },
       fluids = {
         ["water"] = true,
+      },
+    }
+    ignored_unlocks["angels-bio-processing-alien-1"] = {
+      items = {
+        ["angels-alien-spores"] = true,
       },
     }
   end
