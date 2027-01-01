@@ -9,6 +9,9 @@ Date: ???
     - Changed entity mining times to match the equivalent vanilla entities (1342)
     - Removed unnecessary technology prerequisites (1343)
     - Rebalanced metal ore pellet recipes from 3 processed ore -> 4 pellets to 4 -> 6, increasing tier 3 smelting yields by 12.5% (1344)
+    - Reduced molten metal used by sheet coil, wire coil and solder coil recipes, so water coils are more efficient than casting plates directly (1345)
+    - Moved productivity module support from the coil to plate, wire and solder recipes to the strand casting recipes (1345)
+    - Halved the ingredients for making tin, silver, gold and platinum wires from plates (1345)
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.1
 Date: 28.07.2026

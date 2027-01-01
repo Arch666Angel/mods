@@ -214,7 +214,7 @@ data:extend({
     auto_recycle = false,
     energy_required = 4,
     ingredients = {
-      { type = "fluid", name = "angels-liquid-molten-gold", amount = 80 },
+      { type = "fluid", name = "angels-liquid-molten-gold", amount = 70 },
       { type = "fluid", name = "water", amount = 40 },
     },
     results = {
@@ -238,12 +238,18 @@ data:extend({
     auto_recycle = false,
     energy_required = 2,
     ingredients = {
-      { type = "fluid", name = "angels-liquid-molten-gold", amount = 140 },
+      { type = "fluid", name = "angels-liquid-molten-gold", amount = 120 },
       { type = "fluid", name = "angels-liquid-coolant", amount = 40, ignored_by_stats = 32 },
     },
     results = {
       { type = "item", name = "angels-roll-gold", amount = 4 },
-      { type = "fluid", name = "angels-liquid-coolant-used", amount = 40, temperature = 300 },
+      {
+        type = "fluid",
+        name = "angels-liquid-coolant-used",
+        amount = 40,
+        ignored_by_productivity = 40,
+        temperature = 300,
+      },
     },
     main_product = "angels-roll-gold",
     icons = angelsmods.functions.add_number_icon_layer(
@@ -263,8 +269,8 @@ data:extend({
     auto_recycle = false,
     energy_required = 4,
     ingredients = {
-      { type = "fluid", name = "angels-liquid-molten-gold", amount = 40 },
-      { type = "fluid", name = "angels-liquid-molten-copper", amount = 40 },
+      { type = "fluid", name = "angels-liquid-molten-gold", amount = 35 },
+      { type = "fluid", name = "angels-liquid-molten-copper", amount = 35 },
       { type = "fluid", name = "water", amount = 40 },
     },
     results = {
@@ -288,13 +294,19 @@ data:extend({
     auto_recycle = false,
     energy_required = 2,
     ingredients = {
-      { type = "fluid", name = "angels-liquid-molten-gold", amount = 70 },
-      { type = "fluid", name = "angels-liquid-molten-copper", amount = 70 },
+      { type = "fluid", name = "angels-liquid-molten-gold", amount = 60 },
+      { type = "fluid", name = "angels-liquid-molten-copper", amount = 60 },
       { type = "fluid", name = "angels-liquid-coolant", amount = 40, ignored_by_stats = 32 },
     },
     results = {
       { type = "item", name = "angels-wire-coil-gold", amount = 8 },
-      { type = "fluid", name = "angels-liquid-coolant-used", amount = 40, temperature = 300 },
+      {
+        type = "fluid",
+        name = "angels-liquid-coolant-used",
+        amount = 40,
+        ignored_by_productivity = 40,
+        temperature = 300,
+      },
     },
     main_product = "angels-wire-coil-gold",
     icons = angelsmods.functions.add_number_icon_layer(
@@ -363,8 +375,8 @@ data:extend({
     categories = { "crafting" },
     energy_required = 0.5,
     ingredients = {
-      { type = "item", name = "copper-cable", amount = 10 },
-      { type = "item", name = "angels-plate-gold", amount = 4 },
+      { type = "item", name = "copper-cable", amount = 5 },
+      { type = "item", name = "angels-plate-gold", amount = 2 },
     },
     results = {
       { type = "item", name = "angels-wire-gold", amount = 5 },

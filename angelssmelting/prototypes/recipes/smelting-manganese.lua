@@ -215,7 +215,7 @@ data:extend({
     auto_recycle = false,
     energy_required = 4,
     ingredients = {
-      { type = "fluid", name = "angels-liquid-molten-manganese", amount = 80 },
+      { type = "fluid", name = "angels-liquid-molten-manganese", amount = 70 },
       { type = "fluid", name = "water", amount = 40 },
     },
     results = {
@@ -239,12 +239,18 @@ data:extend({
     auto_recycle = false,
     energy_required = 2,
     ingredients = {
-      { type = "fluid", name = "angels-liquid-molten-manganese", amount = 140 },
+      { type = "fluid", name = "angels-liquid-molten-manganese", amount = 120 },
       { type = "fluid", name = "angels-liquid-coolant", amount = 40, ignored_by_stats = 32 },
     },
     results = {
       { type = "item", name = "angels-roll-manganese", amount = 4 },
-      { type = "fluid", name = "angels-liquid-coolant-used", amount = 40, temperature = 300 },
+      {
+        type = "fluid",
+        name = "angels-liquid-coolant-used",
+        amount = 40,
+        ignored_by_productivity = 40,
+        temperature = 300,
+      },
     },
     main_product = "angels-roll-manganese",
     icons = angelsmods.functions.add_number_icon_layer(
