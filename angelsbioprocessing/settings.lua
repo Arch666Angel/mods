@@ -8,4 +8,12 @@ data:extend({
     maximum_value = 10,
     order = "a",
   },
+  {
+    type = "string-setting",
+    name = "angels-bio-refugium-puffer-sounds",
+    setting_type = "startup",
+    default_value = "normal",
+    allowed_values = { "normal", "occasional", "off" },
+    order = "b",
+  },
 })

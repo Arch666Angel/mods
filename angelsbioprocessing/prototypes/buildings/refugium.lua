@@ -84,6 +84,13 @@ circuit_connector_definitions["angels-bio-refugium-biter"] =
 
 local item_sounds = require("__base__.prototypes.item_sounds")
 
+-- Chance each tick that a working puffer refugium makes a sound
+local puffer_sound_probability = {
+  normal = 1,
+  occasional = 1 / (10 * 60 * 60), -- average pause between the sounds is 10 minutes
+  off = 0,
+}
+
 data:extend({
   -- FISH
   {
@@ -272,6 +279,7 @@ data:extend({
           volume = 1,
         },
       },
+      probability = puffer_sound_probability[settings.startup["angels-bio-refugium-puffer-sounds"].value],
       idle_sound = { filename = "__base__/sound/idle1.ogg", volume = 0.6 },
     },
     fluid_boxes = {
